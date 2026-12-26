@@ -1,0 +1,304 @@
+2026-12-25 16:43:59,933 [Worker-8: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2026-12-25 17:08:23,171 [Worker-13: Retrieving archetypes:] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=zmdBJFzr2dyyf9Lt34o6rJqMV1fLNzXikJS7SP94CYA-1798198703.5464847-1.0.1.1-VdRuFOPYcck8N02Qs38a0uc0bLX8jrsWAvBSbaKfaD0jCwp0dTzHooTYGBcsMcz..G7xU68yh81tRltPxuQUDu7VUsrXC7kSDlyCXBorQ3Su5hTyNexe.442PG0kxQoY; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=maven.org; Expires=Fri, 25 Dec 2026 12:08:23 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:08:23 GMT
+2026-12-25 17:08:23,254 [Worker-14: Retrieving archetypes:] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=m.LGpKToYz4JR1z4wY093YfQb.4ZC0_lpbPd7vkZBjk-1798198703.544859-1.0.1.1-b3Sm7yDrjI0rGlKK1quhqxE4R8o.A20BNh6SKcT_DiSeP1O.JBT1mYT4zyAe_T_k.O.5Q0AWuZYIlqytD9Upmeh17.i_k3ZTZpLAiLGoHrFBUTiKDMKnY9aQRvQwPJRP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=maven.org; Expires=Fri, 25 Dec 2026 12:08:23 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:08:23 GMT
+2026-12-25 17:10:31,854 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234 [354])
+2026-12-25 17:10:31,856 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234
+2026-12-25 17:10:31,856 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\aopalliance-1.0.jar
+2026-12-25 17:10:31,856 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\guice-5.1.0.jar
+2026-12-25 17:10:31,856 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\httpclient-4.5.14.jar
+2026-12-25 17:10:31,856 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\httpcore-4.4.16.jar
+2026-12-25 17:10:31,856 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\jansi-2.4.0.jar
+2026-12-25 17:10:31,857 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\jcl-over-slf4j-1.7.36.jar
+2026-12-25 17:10:31,857 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-artifact-3.9.6.jar
+2026-12-25 17:10:31,857 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-builder-support-3.9.6.jar
+2026-12-25 17:10:31,857 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-compat-3.9.6.jar
+2026-12-25 17:10:31,857 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-core-3.9.6.jar
+2026-12-25 17:10:31,857 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-embedder-3.9.6.jar
+2026-12-25 17:10:31,857 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-model-3.9.6.jar
+2026-12-25 17:10:31,857 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-model-builder-3.9.6.jar
+2026-12-25 17:10:31,858 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-plugin-api-3.9.6.jar
+2026-12-25 17:10:31,858 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-repository-metadata-3.9.6.jar
+2026-12-25 17:10:31,858 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-resolver-api-1.9.18.jar
+2026-12-25 17:10:31,858 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-resolver-connector-basic-1.9.18.jar
+2026-12-25 17:10:31,858 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-resolver-impl-1.9.18.jar
+2026-12-25 17:10:31,858 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-resolver-named-locks-1.9.18.jar
+2026-12-25 17:10:31,858 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-resolver-provider-3.9.6.jar
+2026-12-25 17:10:31,858 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-resolver-spi-1.9.18.jar
+2026-12-25 17:10:31,858 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-resolver-transport-file-1.9.18.jar
+2026-12-25 17:10:31,858 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-resolver-transport-http-1.9.18.jar
+2026-12-25 17:10:31,858 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-resolver-transport-wagon-1.9.18.jar
+2026-12-25 17:10:31,858 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-resolver-util-1.9.18.jar
+2026-12-25 17:10:31,860 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-settings-3.9.6.jar
+2026-12-25 17:10:31,860 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-settings-builder-3.9.6.jar
+2026-12-25 17:10:31,860 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\maven-shared-utils-3.3.4.jar
+2026-12-25 17:10:31,860 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\org.eclipse.sisu.inject-0.9.0.M2.jar
+2026-12-25 17:10:31,860 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\org.eclipse.sisu.plexus-0.9.0.M2.jar
+2026-12-25 17:10:31,860 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\plexus-build-api-0.0.7.jar
+2026-12-25 17:10:31,860 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\plexus-cipher-2.0.jar
+2026-12-25 17:10:31,860 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\plexus-classworlds-2.7.0.jar
+2026-12-25 17:10:31,861 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\plexus-component-annotations-2.1.0.jar
+2026-12-25 17:10:31,861 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\plexus-interpolation-1.26.jar
+2026-12-25 17:10:31,861 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\plexus-sec-dispatcher-2.0.jar
+2026-12-25 17:10:31,861 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\plexus-utils-3.5.1.jar
+2026-12-25 17:10:31,861 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\wagon-file-3.5.3.jar
+2026-12-25 17:10:31,861 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\wagon-http-3.5.3.jar
+2026-12-25 17:10:31,861 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\wagon-http-shared-3.5.3.jar
+2026-12-25 17:10:31,861 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.600.20231203-1234\jars\wagon-provider-api-3.5.3.jar
+2026-12-25 17:10:31,862 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=com.google.guava_33.0.0.jre [27])
+2026-12-25 17:10:31,864 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\com.google.guava_33.0.0.jre.jar
+2026-12-25 17:10:31,864 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=slf4j.api_2.0.12 [584])
+2026-12-25 17:10:31,864 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\slf4j.api_2.0.12.jar
+2026-12-25 17:10:31,864 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=jakarta.inject.jakarta.inject-api_1.0.5 [44])
+2026-12-25 17:10:31,864 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\jakarta.inject.jakarta.inject-api_1.0.5.jar
+2026-12-25 17:10:31,864 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=jakarta.annotation-api_1.3.5 [40])
+2026-12-25 17:10:31,864 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\jakarta.annotation-api_1.3.5.jar
+2026-12-25 17:10:31,864 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.cli_1.6.0 [75])
+2026-12-25 17:10:31,864 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.apache.commons.cli_1.6.0.jar
+2026-12-25 17:10:31,864 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.commons-codec_1.16.0 [77])
+2026-12-25 17:10:31,865 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.apache.commons.commons-codec_1.16.0.jar
+2026-12-25 17:10:31,865 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.lang3_3.14.0 [81])
+2026-12-25 17:10:31,865 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.apache.commons.lang3_3.14.0.jar
+2026-12-25 17:10:31,865 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=com.google.guava.failureaccess_1.0.2 [29])
+2026-12-25 17:10:31,865 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\com.google.guava.failureaccess_1.0.2.jar
+2026-12-25 17:10:31,873 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.e.m.i.launch.MavenLaunchDelegate - Run build in "C:\Users\dipum\AppData\Local\Temp\m2e-archetypeGenerator10651667751560486096":
+2026-12-25 17:10:31,877 [Worker-16: Launching mavenrun-bf351c3b-6fca-477a-bf06-201000289168] INFO  o.e.m.i.launch.MavenLaunchDelegate -  mvn  -DjavaCompilerVersion=17 -DjunitVersion=5.11.0 -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=1.5 -DgroupId=dipuIT -DartifactId=MavenProj01 -Dversion=0.0.1-SNAPSHOT -Dpackage=com.dipu.service -DoutputDirectory=D:\Project\JRTP-DipuN-Project -Dstyle.color=always -U archetype:generate
+2026-12-25 17:10:43,958 [Worker-15: Creating maven-archetype-quickstart] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Collecting project info '/pom.xml' D:\Project\JRTP-DipuN-Project\MavenProj01\pom.xml
+2026-12-25 17:10:45,707 [Worker-15: Creating maven-archetype-quickstart] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: dipuIT:MavenProj01:0.0.1-SNAPSHOT @ D:\Project\JRTP-DipuN-Project\MavenProj01\pom.xml.
+2026-12-25 17:10:47,041 [Worker-15: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /MavenProj01/src/main/java
+2026-12-25 17:10:47,043 [Worker-15: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /MavenProj01/src/main/resources
+2026-12-25 17:10:47,048 [Worker-15: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /MavenProj01/src/test/java
+2026-12-25 17:10:47,049 [Worker-15: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /MavenProj01/src/test/resources
+2026-12-25 17:10:47,550 [Worker-15: Creating maven-archetype-quickstart] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 3 sec
+2026-12-25 17:10:48,632 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Project\JRTP-DipuN-Project\MavenProj01\src\main\resources
+2026-12-25 17:10:48,636 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Project\JRTP-DipuN-Project\MavenProj01\src\test\resources
+2026-12-25 17:22:38,823 [Worker-28: Building] ERROR o.e.m.c.i.p.r.ProjectRegistryManager - Could not read pom.xml
+org.eclipse.core.runtime.CoreException: Could not read pom.xml
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:245)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refreshPhase2(ProjectRegistryManager.java:587)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:487)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:366)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:318)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.getProjectFacade(MavenBuilder.java:146)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:84)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.apache.maven.model.io.ModelParseException: in epilog non whitespace content is not allowed but got D (position: END_TAG seen ...</build>\r\n</project>D... @102:12) 
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:96)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:74)
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:243)
+	... 24 common frames omitted
+Caused by: org.codehaus.plexus.util.xml.pull.XmlPullParserException: in epilog non whitespace content is not allowed but got D (position: END_TAG seen ...</build>\r\n</project>D... @102:12) 
+	at org.codehaus.plexus.util.xml.pull.MXParser.parseEpilog(MXParser.java:2090)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextImpl(MXParser.java:1753)
+	at org.codehaus.plexus.util.xml.pull.MXParser.next(MXParser.java:1375)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:627)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:654)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:93)
+	... 26 common frames omitted
+2026-12-25 17:22:40,048 [Worker-29: Building] ERROR o.e.m.c.i.p.r.ProjectRegistryManager - Could not read pom.xml
+org.eclipse.core.runtime.CoreException: Could not read pom.xml
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:245)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refreshPhase2(ProjectRegistryManager.java:587)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:487)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:366)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:318)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.getProjectFacade(MavenBuilder.java:146)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:84)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.apache.maven.model.io.ModelParseException: in epilog non whitespace content is not allowed but got D (position: END_TAG seen ...</build>\r\n</project>D... @102:12) 
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:96)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:74)
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:243)
+	... 24 common frames omitted
+Caused by: org.codehaus.plexus.util.xml.pull.XmlPullParserException: in epilog non whitespace content is not allowed but got D (position: END_TAG seen ...</build>\r\n</project>D... @102:12) 
+	at org.codehaus.plexus.util.xml.pull.MXParser.parseEpilog(MXParser.java:2090)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextImpl(MXParser.java:1753)
+	at org.codehaus.plexus.util.xml.pull.MXParser.next(MXParser.java:1375)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:627)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:654)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:93)
+	... 26 common frames omitted
+2026-12-25 17:23:16,647 [Worker-30: reload maven project] ERROR o.e.m.c.i.p.r.ProjectRegistryManager - Failed to read Maven project: Some problems were encountered while processing the POMs:
+[FATAL] Non-parseable POM D:\Project\JRTP-DipuN-Project\MavenProj01\pom.xml: in comment after two dashes (--) next character must be > not   (position: END_TAG seen ...</dependency>\r\n\t\t<!-- ... @40:8)  @ line 40, column 8
+
+org.apache.maven.project.ProjectBuildingException: Some problems were encountered while processing the POMs:
+[FATAL] Non-parseable POM D:\Project\JRTP-DipuN-Project\MavenProj01\pom.xml: in comment after two dashes (--) next character must be > not   (position: END_TAG seen ...</dependency>\r\n\t\t<!-- ... @40:8)  @ line 40, column 8
+
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readMavenProjects(IMavenToolbox.java:140)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.lambda$22(ProjectRegistryManager.java:939)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.readProjectsWithDependencies(ProjectRegistryManager.java:935)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.create(ProjectRegistryManager.java:219)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectManager.create(MavenProjectManager.java:105)
+	at org.eclipse.m2e.core.ui.internal.actions.SelectionUtil.getMavenProject(SelectionUtil.java:239)
+	at org.eclipse.m2e.editor.pom.MavenPomEditor.readMavenProject(MavenPomEditor.java:709)
+	at org.eclipse.m2e.editor.pom.MavenPomEditor$4.run(MavenPomEditor.java:1029)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+2026-12-25 17:23:16,877 [Worker-27: Building] ERROR o.e.m.c.i.p.r.ProjectRegistryManager - Could not read pom.xml
+org.eclipse.core.runtime.CoreException: Could not read pom.xml
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:245)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refreshPhase2(ProjectRegistryManager.java:587)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:487)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:366)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:318)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.getProjectFacade(MavenBuilder.java:146)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:84)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.apache.maven.model.io.ModelParseException: in comment after two dashes (--) next character must be > not   (position: END_TAG seen ...</dependency>\r\n\t\t<!-- ... @40:8) 
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:96)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:74)
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:243)
+	... 24 common frames omitted
+Caused by: org.codehaus.plexus.util.xml.pull.XmlPullParserException: in comment after two dashes (--) next character must be > not   (position: END_TAG seen ...</dependency>\r\n\t\t<!-- ... @40:8) 
+	at org.codehaus.plexus.util.xml.pull.MXParser.parseComment(MXParser.java:3018)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextImpl(MXParser.java:1477)
+	at org.codehaus.plexus.util.xml.pull.MXParser.next(MXParser.java:1375)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextTag(MXParser.java:1357)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.parseDependencyManagement(MavenXpp3Reader.java:1515)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.parseModel(MavenXpp3Reader.java:2312)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:623)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:654)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:93)
+	... 26 common frames omitted
+2026-12-25 17:23:36,756 [Worker-29: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: dipuIT:MavenProj01:0.0.1-SNAPSHOT @ D:\Project\JRTP-DipuN-Project\MavenProj01\pom.xml.
+2026-12-25 17:23:36,947 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Project\JRTP-DipuN-Project\MavenProj01\src\main\resources
+2026-12-25 17:23:36,950 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Project\JRTP-DipuN-Project\MavenProj01\src\test\resources
+2026-12-25 17:23:38,014 [Worker-28: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Project\JRTP-DipuN-Project\MavenProj01\src\main\resources
+2026-12-25 17:23:38,015 [Worker-28: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Project\JRTP-DipuN-Project\MavenProj01\src\test\resources
+2026-12-25 17:24:00,326 [Worker-31: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: dipuIT:MavenProj01:0.0.1-SNAPSHOT @ D:\Project\JRTP-DipuN-Project\MavenProj01\pom.xml.
+2026-12-25 17:24:00,445 [Worker-31: Building] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=AZne1m_K6BwuEizA6ymEMeZtEc3Ndq7UEsjwuPdIUKM-1798199640.8411283-1.0.1.1-PkjujgjWf1evIMdzZevhNGkXGpeDRfhId0Vt64fh.lodxoCgCUYX3BgxthL1hArlH0rB5JUcLtoDjjpAihu7KPPj0pwtBuz21CfRkNBja8SqQVahkZqWNHvWOQAZruuv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:00 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:00 GMT
+2026-12-25 17:24:00,447 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/7.1.1/spring-context-support-7.1.1.pom
+2026-12-25 17:24:00,481 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/7.1.1/spring-context-support-7.1.1.pom
+2026-12-25 17:24:00,509 [Worker-31: Building] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=sqS9bL_RaBgYfZ3m8Scpb9Wy3zUo9zqYZEBY1ycF9HY-1798199640.911564-1.0.1.1-__KNeX9F5IyadHcU6A6gzu8JEyYbP_Wc0XmC.1394DTPvoS_u0XhxE4QSiWuJgOgb5Ae0SVaLveWXA0BoY1hC42NXBT4erkzwmP.vlNDUgLfnN7HewBeEMoBEHhrq425; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:00 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:00 GMT
+2026-12-25 17:24:00,511 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-beans/7.1.1/spring-beans-7.1.1.pom
+2026-12-25 17:24:00,532 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-beans/7.1.1/spring-beans-7.1.1.pom
+2026-12-25 17:24:00,563 [Worker-31: Building] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=rP50.YIr2ZHaHK2G.wScnqpG7pGvE0hGKhD_8NOcpzc-1798199640.9621944-1.0.1.1-qFyA6ETUERgSvWj1udSHdvcpXy3vfu3UkGnIe58Yyeheo6jdMdQuDy58AFXa3xCAkkQStBArqmEMbvRr1J00pEi0voGV9Mvl8BZIlDaA4bwn0H5xBLO8h3aiaHN9u08m; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:00 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:00 GMT
+2026-12-25 17:24:00,565 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-core/7.1.1/spring-core-7.1.1.pom
+2026-12-25 17:24:00,588 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-core/7.1.1/spring-core-7.1.1.pom
+2026-12-25 17:24:00,631 [Worker-31: Building] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=YraRFmRahRkBVuHvhyHVe4c0Lico.y_Y7CyyByR_hoE-1798199641.0310314-1.0.1.1-2aCmeL87bGSs1NlbxQ5tFixgdLG6xArGqVevFlixSFaep1A5o7eK1JsVW_argq88C27tGKeMXocVA_QZmMY_ylf4xSIh7tvykJA_BjOhAc3mO2GaIpIkV.N1brn6TBjD; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+2026-12-25 17:24:00,633 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-context/7.1.1/spring-context-7.1.1.pom
+2026-12-25 17:24:00,661 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-context/7.1.1/spring-context-7.1.1.pom
+2026-12-25 17:24:00,690 [Worker-31: Building] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=SdSoJlQLCIFVe8QGSf_ItdK8SWB3LS8A_E32Hf2jZ2Y-1798199641.0916553-1.0.1.1-nfGQapR_0ZzLelwyfhkttWL9OVXuhNv7ifKbVHMx36cMsHxJjCJ7sVP7SBXnCHXToZ.N.0hrqnsm79JGfoJ4w.IqZkEu92yLMo1qFAoEMEBzc2AZQ2zZ3ZtXPeJQ0wI2; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+2026-12-25 17:24:00,693 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-aop/7.1.1/spring-aop-7.1.1.pom
+2026-12-25 17:24:00,714 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-aop/7.1.1/spring-aop-7.1.1.pom
+2026-12-25 17:24:00,748 [Worker-31: Building] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=Fb8UF4vTpmstbhXKiHLu6xDt78yTyGS3H7sLMrmDbBA-1798199641.146208-1.0.1.1-t7I1Y2._HcHTXS9UDP9YIcXptgKRPxR_chw7.NFjMmrw3f6IjYry38XeoXCfq9yv39BnqzziX9HBZHUJx.lm0zXiTj_ZYy.sy.0_82aXiKbMBGwlagSBOeQ.FACZoDxs; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+2026-12-25 17:24:00,750 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-expression/7.1.1/spring-expression-7.1.1.pom
+2026-12-25 17:24:00,772 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-expression/7.1.1/spring-expression-7.1.1.pom
+2026-12-25 17:24:00,804 [Worker-31: Building] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=gN8GfWYIIwFw_9_Q9r95fEiREJhIA9bg6cPqcBukcZg-1798199641.2002287-1.0.1.1-MNXzYvBNjrNCEe2Y9wN7ITfffcTS72wUcHXmkZK3_slind.FFmuN7_aelYU57zPCbOhRDz4mvPeb3Pgtvuvp2qLmwq3aQxZM2p1a8hxu0xYat_o_PiZJvPzccaiP1KdT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+2026-12-25 17:24:00,804 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.18.1/micrometer-observation-1.18.1.pom
+2026-12-25 17:24:00,823 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.18.1/micrometer-observation-1.18.1.pom
+2026-12-25 17:24:00,863 [Worker-31: Building] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=fOw_2eGX8YMlxC5qcmuHUbvzve9sBaBjBPN6XGS5_KE-1798199641.254389-1.0.1.1-cBOig_yQxmcQ0Y0P5SrFErrRcgPHh6bV4a4wpZov7hWlGUBvo8_G5h.Gs0gaahRP_Ri46VB2jlHipcD7UUI9TkPRyYNllCvIN2CTRH3q3PWbIzuW_Xeq2skgcHtbNR5U; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+2026-12-25 17:24:00,864 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.18.1/micrometer-commons-1.18.1.pom
+2026-12-25 17:24:00,885 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.18.1/micrometer-commons-1.18.1.pom
+2026-12-25 17:24:00,926 [Worker-31: Building] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=9HC1EvorWMhzUOEEmpZUoK9ADHZcfYCbXE2iQbm1f04-1798199641.324765-1.0.1.1-DRNir9bUeHXt4dGx2erQ3Uc7w.5jW8n6vHZIrUffiWA6iKE8qcgAFBQlRkWUzenXReH7Sr0CLOyqhs7E6uhhMPZD2c21vGAHilwBoFyOFMx0i6YokEf90WPGN1pSKNKg; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+2026-12-25 17:24:00,927 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/7.1.1/spring-context-support-7.1.1.jar
+2026-12-25 17:24:00,984 [Worker-31: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/7.1.1/spring-context-support-7.1.1.jar
+2026-12-25 17:24:01,026 [BasicRepositoryConnector-repo.maven.apache.org-0-0] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=G.NTmYYYRRoanEM7WTwwZFv3NNn639eVQzvx1O3Fe4M-1798199641.412399-1.0.1.1-gMPIBoqADQdXLvFADIDzesLhUKHFg3cDgvFnspYHpapcIJupLdE6OSEVhVB90Jxut43Len8CM1YcO_HfrMG0BaxYfDuglUOCJZ1EbdVI.mEeqQodZ5i5hpz4PmjAAcEp; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+2026-12-25 17:24:01,028 [BasicRepositoryConnector-repo.maven.apache.org-0-0] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-beans/7.1.1/spring-beans-7.1.1.jar
+2026-12-25 17:24:01,105 [BasicRepositoryConnector-repo.maven.apache.org-0-2] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=.roeUNF_J.ssJJ.NAm0wDupvJQLFFdF.CTAavKqoR04-1798199641.503049-1.0.1.1-_p8.VrgCQoVzQ_aK4idwgwEwXPULZv_ZTGnJ7pQsvuaFe6drZCZrAknqX9jsTyTbHjQUA7By2SDJGoSQLVY2Ms47xzwN_Axc96Vmfaahl8C_xrHGxHu1YSDNjKM.8pO_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+2026-12-25 17:24:01,108 [BasicRepositoryConnector-repo.maven.apache.org-0-2] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-aop/7.1.1/spring-aop-7.1.1.jar
+2026-12-25 17:24:01,110 [BasicRepositoryConnector-repo.maven.apache.org-0-1] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=USl80UFoz8p97K6mOgX0cYswT9_95ihij__yh4_Mohw-1798199641.5045161-1.0.1.1-VTsH2FtCOKMbxbz_4Sm_p7FzxKNKpQ03pSgCOwSmigSM_cZrkCtQlTKH1Tq0cPH6QII9O.HNOtWSXrYWVGweeUY5cJzdkzAHZQc6o_kYfocpPpR9kl_CoY.MRb9N.xb5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+2026-12-25 17:24:01,110 [BasicRepositoryConnector-repo.maven.apache.org-0-4] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=glKJjLLZrp2Lf_SfWLs_4byewB1_Uswf_x_ApkQ7PpU-1798199641.5044138-1.0.1.1-qGvmVECkEOGj2BEcCsYxRJf42WZ9GkJ3xOxcYCgcR8X2bHvOWdIkFoh31gaVGQQkvuaICH2rRy6h4QlSi0Jivc1phqOZCevCm18zaAlncsM.h8KImp7edi4nTS4.JVyQ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+2026-12-25 17:24:01,111 [BasicRepositoryConnector-repo.maven.apache.org-0-1] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-context/7.1.1/spring-context-7.1.1.jar
+2026-12-25 17:24:01,112 [BasicRepositoryConnector-repo.maven.apache.org-0-4] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.18.1/micrometer-observation-1.18.1.jar
+2026-12-25 17:24:01,116 [BasicRepositoryConnector-repo.maven.apache.org-0-3] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=Zm28qNYpS9aPxKa57ebHIuT52DhEYNyT1EQBrMRjfR0-1798199641.5049376-1.0.1.1-Jyi2jouXqUgFJF_F0EaKW5UdeTPwDjcEei5BsU07SbQAu6_ODkpDllLdqiLEG136J9GYpbucPzCKHaJ6bpFcpbGO378XOVvj0xCWCYrakiThm00tAwgS0rEDsJWz0BTU; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+2026-12-25 17:24:01,118 [BasicRepositoryConnector-repo.maven.apache.org-0-3] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-expression/7.1.1/spring-expression-7.1.1.jar
+2026-12-25 17:24:01,189 [BasicRepositoryConnector-repo.maven.apache.org-0-4] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.18.1/micrometer-observation-1.18.1.jar
+2026-12-25 17:24:01,225 [BasicRepositoryConnector-repo.maven.apache.org-0-4] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=utbfDG_c9PXSA5yFmlGKu74rtfvmA4qZjw3x3x_JAiQ-1798199641.6206372-1.0.1.1-JVgsxfEg_12AuWsJjs6nhwNylj05PjySPOCTzjuiplVm0I64GRYqgznm6g1UP0xhrO_FdyHpP8sMmP30R5NuLGGLYT.LgKhKbDEPQrD1Kg6G660ZDGHA76TMT..Xab2R; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+2026-12-25 17:24:01,227 [BasicRepositoryConnector-repo.maven.apache.org-0-4] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.18.1/micrometer-commons-1.18.1.jar
+2026-12-25 17:24:01,255 [BasicRepositoryConnector-repo.maven.apache.org-0-4] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.18.1/micrometer-commons-1.18.1.jar
+2026-12-25 17:24:01,262 [BasicRepositoryConnector-repo.maven.apache.org-0-0] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-beans/7.1.1/spring-beans-7.1.1.jar
+2026-12-25 17:24:01,280 [BasicRepositoryConnector-repo.maven.apache.org-0-4] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=g7UwQy6KOCjWPC1iivOQrrJDCxVnaIiyM8CHPGVTIXI-1798199641.680009-1.0.1.1-s4NG56thF9HQX_CQ.dkYkYFC9X3vx5zC.eFdkWwvIwl4pBix.KImox16dj9j5flnzgoobeQM7vXKfoNTcJWaEcBmE.e_yq4tMLdZGDXIs.g_Nnxe_Icoa59RJA.tuP9S; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+2026-12-25 17:24:01,281 [BasicRepositoryConnector-repo.maven.apache.org-0-4] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-core/7.1.1/spring-core-7.1.1.jar
+2026-12-25 17:24:01,303 [BasicRepositoryConnector-repo.maven.apache.org-0-2] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-aop/7.1.1/spring-aop-7.1.1.jar
+2026-12-25 17:24:01,362 [BasicRepositoryConnector-repo.maven.apache.org-0-3] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-expression/7.1.1/spring-expression-7.1.1.jar
+2026-12-25 17:24:01,532 [BasicRepositoryConnector-repo.maven.apache.org-0-4] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-core/7.1.1/spring-core-7.1.1.jar
+2026-12-25 17:24:01,807 [BasicRepositoryConnector-repo.maven.apache.org-0-1] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-context/7.1.1/spring-context-7.1.1.jar
+2026-12-25 17:24:01,995 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Project\JRTP-DipuN-Project\MavenProj01\src\main\resources
+2026-12-25 17:24:01,999 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Project\JRTP-DipuN-Project\MavenProj01\src\test\resources
+2026-12-25 17:24:02,975 [Worker-28: Download sources and javadoc] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=sh2CUt5BGaxcif9LoM_3RIhN5Ar14nBydtR9BVlNaR8-1798199643.368628-1.0.1.1-e9BgDGJay6TK2ia_RKZG.PEh5k3He22aeDSZShPoO6gLx7SDgtqxQr8IgGXOuUsEkmEfgiPD83jmXWaadBdWklmL0AHo9gwdmApvsj2ZGNI.Ew3J0QWqPQ0gUszTiu6D; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:03 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:03 GMT
+2026-12-25 17:24:02,977 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/7.1.1/spring-context-support-7.1.1-sources.jar
+2026-12-25 17:24:03,027 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/7.1.1/spring-context-support-7.1.1-sources.jar
+2026-12-25 17:24:03,032 [Worker-28: Download sources and javadoc] INFO  o.e.m.j.internal.DownloadSourcesJob - Downloaded sources for org.springframework:spring-context-support:7.1.1
+2026-12-25 17:24:03,068 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Project\JRTP-DipuN-Project\MavenProj01\src\main\resources
+2026-12-25 17:24:03,070 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\Project\JRTP-DipuN-Project\MavenProj01\src\test\resources
+2026-12-25 17:24:03,105 [Worker-28: Download sources and javadoc] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=.sYF9INvxB4olYV64SGAqs7d0u5_9xNHSdZT.LUoeso-1798199643.5064127-1.0.1.1-0tXxBa1jgsBGq7zfvCScdfpfsBGAnxh7skVvFShLLfVjBZxHaexQP9hH1iD63iN1Fu2jXVezgbz1TvmVgFaXqT8keYe6ZqVwWlrxfn1oeN6AbHb7cp7PKOaKoa072yxM; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:03 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:03 GMT
+2026-12-25 17:24:03,109 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-beans/7.1.1/spring-beans-7.1.1-sources.jar
+2026-12-25 17:24:03,196 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-beans/7.1.1/spring-beans-7.1.1-sources.jar
+2026-12-25 17:24:03,200 [Worker-28: Download sources and javadoc] INFO  o.e.m.j.internal.DownloadSourcesJob - Downloaded sources for org.springframework:spring-beans:7.1.1
+2026-12-25 17:24:03,277 [Worker-28: Download sources and javadoc] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=n2S2ax.lHtjZa1tTmZeto.NQITdubQNvLO4pB0Q3uBo-1798199643.6634128-1.0.1.1-8Sz0hc8YrsDIxOsaxHU78Dn0Y6Z_xqar0aezdPyyZzmkVALbCQC7O9H3aqB3bPXW8hUcS85Kw2fmlXmhtgPDxuN26lzklbhgP7w7.rvs7yqeXDaMi5OVIT8lu9SFK4mw; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:03 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:03 GMT
+2026-12-25 17:24:03,278 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-context/7.1.1/spring-context-7.1.1-sources.jar
+2026-12-25 17:24:03,436 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-context/7.1.1/spring-context-7.1.1-sources.jar
+2026-12-25 17:24:03,440 [Worker-28: Download sources and javadoc] INFO  o.e.m.j.internal.DownloadSourcesJob - Downloaded sources for org.springframework:spring-context:7.1.1
+2026-12-25 17:24:03,494 [Worker-28: Download sources and javadoc] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=ur2aEmxmWQLvGGIDsgj_7M5ujn9YsaEkWniAKO3TEcQ-1798199643.8912728-1.0.1.1-g5YM9OLSb6kz2drApQtPObWO6xWIIhUaOKQ7ukGvFATCM842rtwZSqc5rvssIdp9qqHcyc8uV.tuzMKWdBjMqSeyLu3QDfwL3nN1DjKPpZmUDWfDURjmlHlxUPHvB_WV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:03 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:03 GMT
+2026-12-25 17:24:03,495 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-aop/7.1.1/spring-aop-7.1.1-sources.jar
+2026-12-25 17:24:03,565 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-aop/7.1.1/spring-aop-7.1.1-sources.jar
+2026-12-25 17:24:03,569 [Worker-28: Download sources and javadoc] INFO  o.e.m.j.internal.DownloadSourcesJob - Downloaded sources for org.springframework:spring-aop:7.1.1
+2026-12-25 17:24:03,635 [Worker-28: Download sources and javadoc] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=KE8s4TfQf3_w4N0lTqz5WLSMcbXTLLs945rWw788nwM-1798199644.0362337-1.0.1.1-L.g3LejGcO0Kttk2_ofSlP_fvrwprn1XFuoxRZbCHVcgT4ZWgU0NfLZxHs5uj3FN_OMbYMKIX84jvlrb_oSX7YT.bNPeu9AotGiWz376Wmd5jdwzAjM1UqEHsehBkGYl; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:04 GMT
+2026-12-25 17:24:03,635 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-expression/7.1.1/spring-expression-7.1.1-sources.jar
+2026-12-25 17:24:03,683 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-expression/7.1.1/spring-expression-7.1.1-sources.jar
+2026-12-25 17:24:03,686 [Worker-28: Download sources and javadoc] INFO  o.e.m.j.internal.DownloadSourcesJob - Downloaded sources for org.springframework:spring-expression:7.1.1
+2026-12-25 17:24:03,748 [Worker-28: Download sources and javadoc] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=FPsuqwZxUhkWrZYRNp_h2L9ruF8jv8PI4KAf3k77QI0-1798199644.142277-1.0.1.1-Taml11qUdlh5Bn_lCufAFd5tim0FONPyyHB_ivdUEkbO.Q54oXZ4ckvtVnytzqW03ZD6ICMMf2XN26BuCcIKahfketq0sIMfklC_.5pifLcrRRk_PfzIpDEL_DhMf_aZ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:04 GMT
+2026-12-25 17:24:03,750 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.18.1/micrometer-observation-1.18.1-sources.jar
+2026-12-25 17:24:03,769 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.18.1/micrometer-observation-1.18.1-sources.jar
+2026-12-25 17:24:03,773 [Worker-28: Download sources and javadoc] INFO  o.e.m.j.internal.DownloadSourcesJob - Downloaded sources for io.micrometer:micrometer-observation:1.18.1
+2026-12-25 17:24:03,842 [Worker-28: Download sources and javadoc] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=lNU4znxtpEcYXjxX6eeEl6YtVkQLQnqgkydzC70hcEc-1798199644.2378747-1.0.1.1-MCkmw56B9rYe1iZrrPU60ZJo1QuvnKnyiFKLInBBlSrjfQOPqEt.Ys_wzVXPmpxUYRFGLF2XuKLBk19CFiXj_RIN1qQxIxT1dU7grF2tRYEiUk7ypaHhxCF92TsxyZhn; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:04 GMT
+2026-12-25 17:24:03,843 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.18.1/micrometer-commons-1.18.1-sources.jar
+2026-12-25 17:24:04,249 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.18.1/micrometer-commons-1.18.1-sources.jar
+2026-12-25 17:24:04,252 [Worker-28: Download sources and javadoc] INFO  o.e.m.j.internal.DownloadSourcesJob - Downloaded sources for io.micrometer:micrometer-commons:1.18.1
+2026-12-25 17:24:04,342 [Worker-28: Download sources and javadoc] WARN  o.a.h.c.p.ResponseProcessCookies - Invalid cookie header: "set-cookie: __cf_bm=RXlYA.BrjqWunI1cTdvKtr5rq6CQ.qdrtoRRPIWyMGw-1798199644.735955-1.0.1.1-SaO_U6AUa0XIyA5z3cHYcTJsGTy1ajEvydVRKvSdWrPt83PyG9NeCtvbe7EIu1_HYguBc9GgIh3oOK29cLjpc71DjpZRyNU4uxqw12KHnLV7TC01qVfbF.ioBqr6IBdi; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:04 GMT
+2026-12-25 17:24:04,343 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/org/springframework/spring-core/7.1.1/spring-core-7.1.1-sources.jar
+2026-12-25 17:24:04,521 [Worker-28: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/org/springframework/spring-core/7.1.1/spring-core-7.1.1-sources.jar
+2026-12-25 17:24:04,525 [Worker-28: Download sources and javadoc] INFO  o.e.m.j.internal.DownloadSourcesJob - Downloaded sources for org.springframework:spring-core:7.1.1

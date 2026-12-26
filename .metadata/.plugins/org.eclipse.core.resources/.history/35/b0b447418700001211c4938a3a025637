@@ -1,0 +1,13 @@
+package com.dipu.util;
+
+/**
+ * Hello world!
+ *
+ */
+public class StringUtil 
+{
+    public static void main( String[] args )
+    {
+        System.out.println( "Hello World!" );
+    }
+}

@@ -1,0 +1,1671 @@
+!SESSION 2026-12-25 16:39:22.251 -----------------------------------------------
+eclipse.buildId=4.22.1.202405011620
+java.version=17.0.11
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-12-25 16:39:50.672
+!MESSAGE Both 'org.eclipse.jst.j2ee.core' and 'org.eclipse.jst.j2ee.core' register a package for 'application.xmi'
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-25 16:39:50.895
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-25 16:43:55.260
+!MESSAGE Logback config file: D:\Project\JRTP-DipuN-Project\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.6.0.20240217-1525.xml
+
+!ENTRY org.eclipse.ui 2 0 2026-12-25 16:43:55.741
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-12-25 16:43:55.741
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2026-12-25 16:43:56.035
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-12-25 16:43:56.035
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-12-25 16:43:59.967
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\dipum'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:08:23.172
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=zmdBJFzr2dyyf9Lt34o6rJqMV1fLNzXikJS7SP94CYA-1798198703.5464847-1.0.1.1-VdRuFOPYcck8N02Qs38a0uc0bLX8jrsWAvBSbaKfaD0jCwp0dTzHooTYGBcsMcz..G7xU68yh81tRltPxuQUDu7VUsrXC7kSDlyCXBorQ3Su5hTyNexe.442PG0kxQoY; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=maven.org; Expires=Fri, 25 Dec 2026 12:08:23 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:08:23 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:08:23.256
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=m.LGpKToYz4JR1z4wY093YfQb.4ZC0_lpbPd7vkZBjk-1798198703.544859-1.0.1.1-b3Sm7yDrjI0rGlKK1quhqxE4R8o.A20BNh6SKcT_DiSeP1O.JBT1mYT4zyAe_T_k.O.5Q0AWuZYIlqytD9Upmeh17.i_k3ZTZpLAiLGoHrFBUTiKDMKnY9aQRvQwPJRP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=maven.org; Expires=Fri, 25 Dec 2026 12:08:23 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:08:23 GMT
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 17:10:47.238
+!MESSAGE Classpath changed for project: MavenProj01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 17:10:47.585
+!MESSAGE Classpath changed for project: MavenProj01
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2026-12-25 17:12:20.919
+!MESSAGE Command list starting LS: org.springframework.tooling.boot.ls
+START:
+C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_17.0.11.v20240426-1830\jre\bin\javaw.exe
+-cp
+C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.springframework.tooling.boot.ls_1.54.0.202405011602\servers\spring-boot-language-server\BOOT-INF\classes;C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.springframework.tooling.boot.ls_1.54.0.202405011602\servers\spring-boot-language-server\BOOT-INF\lib\*
+-Dsts.lsp.client=eclipse
+-Xmx1024m
+-XX:TieredStopAtLevel=1
+-Xlog:jni+resolve=off
+-Dspring.config.location=file:C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.springframework.tooling.boot.ls_1.54.0.202405011602\servers\spring-boot-language-server\BOOT-INF\classes\application.properties
+-XX:ErrorFile=D:/Project/JRTP-DipuN-Project/.metadata/.plugins/org.springframework.tooling.boot.ls/fatal-error-spring-boot_1798198940918
+org.springframework.ide.vscode.boot.app.BootLanguageServerBootApp
+--languageserver.hover-timeout=225
+END
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 17:12:20.920
+!MESSAGE DelegatingStreamConnectionProvider - Starting Boot LS
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2026-12-25 17:12:20.940
+!MESSAGE Started org.springframework.tooling.boot.ls LS process 20848
+
+!ENTRY org.eclipse.m2e.logback.appender 4 0 2026-12-25 17:22:38.827
+!MESSAGE Could not read pom.xml
+!STACK 1
+org.eclipse.core.runtime.CoreException: Could not read pom.xml
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:245)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refreshPhase2(ProjectRegistryManager.java:587)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:487)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:366)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:318)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.getProjectFacade(MavenBuilder.java:146)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:84)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.apache.maven.model.io.ModelParseException: in epilog non whitespace content is not allowed but got D (position: END_TAG seen ...</build>\r\n</project>D... @102:12) 
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:96)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:74)
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:243)
+	... 24 more
+Caused by: org.codehaus.plexus.util.xml.pull.XmlPullParserException: in epilog non whitespace content is not allowed but got D (position: END_TAG seen ...</build>\r\n</project>D... @102:12) 
+	at org.codehaus.plexus.util.xml.pull.MXParser.parseEpilog(MXParser.java:2090)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextImpl(MXParser.java:1753)
+	at org.codehaus.plexus.util.xml.pull.MXParser.next(MXParser.java:1375)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:627)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:654)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:93)
+	... 26 more
+!SUBENTRY 1 org.eclipse.m2e.core 4 0 2026-12-25 17:22:38.828
+!MESSAGE Could not read pom.xml
+!STACK 0
+org.apache.maven.model.io.ModelParseException: in epilog non whitespace content is not allowed but got D (position: END_TAG seen ...</build>\r\n</project>D... @102:12) 
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:96)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:74)
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:243)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refreshPhase2(ProjectRegistryManager.java:587)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:487)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:366)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:318)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.getProjectFacade(MavenBuilder.java:146)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:84)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.codehaus.plexus.util.xml.pull.XmlPullParserException: in epilog non whitespace content is not allowed but got D (position: END_TAG seen ...</build>\r\n</project>D... @102:12) 
+	at org.codehaus.plexus.util.xml.pull.MXParser.parseEpilog(MXParser.java:2090)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextImpl(MXParser.java:1753)
+	at org.codehaus.plexus.util.xml.pull.MXParser.next(MXParser.java:1375)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:627)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:654)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:93)
+	... 26 more
+
+!ENTRY org.eclipse.m2e.logback.appender 4 0 2026-12-25 17:22:40.050
+!MESSAGE Could not read pom.xml
+!STACK 1
+org.eclipse.core.runtime.CoreException: Could not read pom.xml
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:245)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refreshPhase2(ProjectRegistryManager.java:587)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:487)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:366)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:318)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.getProjectFacade(MavenBuilder.java:146)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:84)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.apache.maven.model.io.ModelParseException: in epilog non whitespace content is not allowed but got D (position: END_TAG seen ...</build>\r\n</project>D... @102:12) 
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:96)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:74)
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:243)
+	... 24 more
+Caused by: org.codehaus.plexus.util.xml.pull.XmlPullParserException: in epilog non whitespace content is not allowed but got D (position: END_TAG seen ...</build>\r\n</project>D... @102:12) 
+	at org.codehaus.plexus.util.xml.pull.MXParser.parseEpilog(MXParser.java:2090)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextImpl(MXParser.java:1753)
+	at org.codehaus.plexus.util.xml.pull.MXParser.next(MXParser.java:1375)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:627)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:654)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:93)
+	... 26 more
+!SUBENTRY 1 org.eclipse.m2e.core 4 0 2026-12-25 17:22:40.050
+!MESSAGE Could not read pom.xml
+!STACK 0
+org.apache.maven.model.io.ModelParseException: in epilog non whitespace content is not allowed but got D (position: END_TAG seen ...</build>\r\n</project>D... @102:12) 
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:96)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:74)
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:243)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refreshPhase2(ProjectRegistryManager.java:587)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:487)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:366)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:318)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.getProjectFacade(MavenBuilder.java:146)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:84)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.codehaus.plexus.util.xml.pull.XmlPullParserException: in epilog non whitespace content is not allowed but got D (position: END_TAG seen ...</build>\r\n</project>D... @102:12) 
+	at org.codehaus.plexus.util.xml.pull.MXParser.parseEpilog(MXParser.java:2090)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextImpl(MXParser.java:1753)
+	at org.codehaus.plexus.util.xml.pull.MXParser.next(MXParser.java:1375)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:627)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:654)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:93)
+	... 26 more
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 17:22:40.116
+!MESSAGE Classpath changed for project: MavenProj01
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 4 0 2026-12-25 17:22:40.117
+!MESSAGE Cannot invoke "org.eclipse.m2e.core.project.IMavenProjectFacade.getArtifactKey()" because "facade" is null
+!STACK 0
+java.lang.NullPointerException: Cannot invoke "org.eclipse.m2e.core.project.IMavenProjectFacade.getArtifactKey()" because "facade" is null
+	at org.springframework.tooling.jdt.ls.commons.classpath.ClasspathUtil.createProjectBuild(ClasspathUtil.java:235)
+	at org.springframework.tooling.jdt.ls.commons.classpath.SendClasspathNotificationsJob.run(SendClasspathNotificationsJob.java:146)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.m2e.logback.appender 4 0 2026-12-25 17:23:16.647
+!MESSAGE Failed to read Maven project: Some problems were encountered while processing the POMs:
+[FATAL] Non-parseable POM D:\Project\JRTP-DipuN-Project\MavenProj01\pom.xml: in comment after two dashes (--) next character must be > not   (position: END_TAG seen ...</dependency>\r\n\t\t<!-- ... @40:8)  @ line 40, column 8
+!STACK 0
+org.apache.maven.project.ProjectBuildingException: Some problems were encountered while processing the POMs:
+[FATAL] Non-parseable POM D:\Project\JRTP-DipuN-Project\MavenProj01\pom.xml: in comment after two dashes (--) next character must be > not   (position: END_TAG seen ...</dependency>\r\n\t\t<!-- ... @40:8)  @ line 40, column 8
+
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readMavenProjects(IMavenToolbox.java:140)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.lambda$22(ProjectRegistryManager.java:939)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.readProjectsWithDependencies(ProjectRegistryManager.java:935)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.create(ProjectRegistryManager.java:219)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectManager.create(MavenProjectManager.java:105)
+	at org.eclipse.m2e.core.ui.internal.actions.SelectionUtil.getMavenProject(SelectionUtil.java:239)
+	at org.eclipse.m2e.editor.pom.MavenPomEditor.readMavenProject(MavenPomEditor.java:709)
+	at org.eclipse.m2e.editor.pom.MavenPomEditor$4.run(MavenPomEditor.java:1029)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.m2e.logback.appender 4 0 2026-12-25 17:23:16.877
+!MESSAGE Could not read pom.xml
+!STACK 1
+org.eclipse.core.runtime.CoreException: Could not read pom.xml
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:245)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refreshPhase2(ProjectRegistryManager.java:587)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:487)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:366)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:318)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.getProjectFacade(MavenBuilder.java:146)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:84)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.apache.maven.model.io.ModelParseException: in comment after two dashes (--) next character must be > not   (position: END_TAG seen ...</dependency>\r\n\t\t<!-- ... @40:8) 
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:96)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:74)
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:243)
+	... 24 more
+Caused by: org.codehaus.plexus.util.xml.pull.XmlPullParserException: in comment after two dashes (--) next character must be > not   (position: END_TAG seen ...</dependency>\r\n\t\t<!-- ... @40:8) 
+	at org.codehaus.plexus.util.xml.pull.MXParser.parseComment(MXParser.java:3018)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextImpl(MXParser.java:1477)
+	at org.codehaus.plexus.util.xml.pull.MXParser.next(MXParser.java:1375)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextTag(MXParser.java:1357)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.parseDependencyManagement(MavenXpp3Reader.java:1515)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.parseModel(MavenXpp3Reader.java:2312)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:623)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:654)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:93)
+	... 26 more
+!SUBENTRY 1 org.eclipse.m2e.core 4 0 2026-12-25 17:23:16.877
+!MESSAGE Could not read pom.xml
+!STACK 0
+org.apache.maven.model.io.ModelParseException: in comment after two dashes (--) next character must be > not   (position: END_TAG seen ...</dependency>\r\n\t\t<!-- ... @40:8) 
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:96)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:74)
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:243)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refreshPhase2(ProjectRegistryManager.java:587)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:487)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:366)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:318)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.getProjectFacade(MavenBuilder.java:146)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:84)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.codehaus.plexus.util.xml.pull.XmlPullParserException: in comment after two dashes (--) next character must be > not   (position: END_TAG seen ...</dependency>\r\n\t\t<!-- ... @40:8) 
+	at org.codehaus.plexus.util.xml.pull.MXParser.parseComment(MXParser.java:3018)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextImpl(MXParser.java:1477)
+	at org.codehaus.plexus.util.xml.pull.MXParser.next(MXParser.java:1375)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextTag(MXParser.java:1357)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.parseDependencyManagement(MavenXpp3Reader.java:1515)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.parseModel(MavenXpp3Reader.java:2312)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:623)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:654)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:93)
+	... 26 more
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-25 17:23:29.608
+!MESSAGE -2
+!STACK 0
+org.eclipse.jface.text.BadLocationException: -2
+	at org.eclipse.jface.text.TreeLineTracker.nodeByLine(TreeLineTracker.java:302)
+	at org.eclipse.jface.text.TreeLineTracker.getLineLength(TreeLineTracker.java:1106)
+	at org.eclipse.jface.text.AbstractLineTracker.getLineLength(AbstractLineTracker.java:240)
+	at org.eclipse.wst.sse.core.internal.text.BasicStructuredDocument.getLineLength(BasicStructuredDocument.java:1486)
+	at org.eclipse.lsp4e.LSPEclipseUtils.getLineLength(LSPEclipseUtils.java:221)
+	at org.eclipse.lsp4e.LSPEclipseUtils.toOffset(LSPEclipseUtils.java:214)
+	at org.eclipse.lsp4e.operations.diagnostics.LSPDiagnosticsToMarkers.getExistingMarkerFor(LSPDiagnosticsToMarkers.java:226)
+	at org.eclipse.lsp4e.operations.diagnostics.LSPDiagnosticsToMarkers$1.runInWorkspace(LSPDiagnosticsToMarkers.java:162)
+	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:43)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 17:23:36.979
+!MESSAGE Classpath changed for project: MavenProj01
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:00.445
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=AZne1m_K6BwuEizA6ymEMeZtEc3Ndq7UEsjwuPdIUKM-1798199640.8411283-1.0.1.1-PkjujgjWf1evIMdzZevhNGkXGpeDRfhId0Vt64fh.lodxoCgCUYX3BgxthL1hArlH0rB5JUcLtoDjjpAihu7KPPj0pwtBuz21CfRkNBja8SqQVahkZqWNHvWOQAZruuv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:00 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:00 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:00.510
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=sqS9bL_RaBgYfZ3m8Scpb9Wy3zUo9zqYZEBY1ycF9HY-1798199640.911564-1.0.1.1-__KNeX9F5IyadHcU6A6gzu8JEyYbP_Wc0XmC.1394DTPvoS_u0XhxE4QSiWuJgOgb5Ae0SVaLveWXA0BoY1hC42NXBT4erkzwmP.vlNDUgLfnN7HewBeEMoBEHhrq425; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:00 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:00 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:00.564
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=rP50.YIr2ZHaHK2G.wScnqpG7pGvE0hGKhD_8NOcpzc-1798199640.9621944-1.0.1.1-qFyA6ETUERgSvWj1udSHdvcpXy3vfu3UkGnIe58Yyeheo6jdMdQuDy58AFXa3xCAkkQStBArqmEMbvRr1J00pEi0voGV9Mvl8BZIlDaA4bwn0H5xBLO8h3aiaHN9u08m; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:00 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:00 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:00.632
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=YraRFmRahRkBVuHvhyHVe4c0Lico.y_Y7CyyByR_hoE-1798199641.0310314-1.0.1.1-2aCmeL87bGSs1NlbxQ5tFixgdLG6xArGqVevFlixSFaep1A5o7eK1JsVW_argq88C27tGKeMXocVA_QZmMY_ylf4xSIh7tvykJA_BjOhAc3mO2GaIpIkV.N1brn6TBjD; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:00.691
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=SdSoJlQLCIFVe8QGSf_ItdK8SWB3LS8A_E32Hf2jZ2Y-1798199641.0916553-1.0.1.1-nfGQapR_0ZzLelwyfhkttWL9OVXuhNv7ifKbVHMx36cMsHxJjCJ7sVP7SBXnCHXToZ.N.0hrqnsm79JGfoJ4w.IqZkEu92yLMo1qFAoEMEBzc2AZQ2zZ3ZtXPeJQ0wI2; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:00.749
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=Fb8UF4vTpmstbhXKiHLu6xDt78yTyGS3H7sLMrmDbBA-1798199641.146208-1.0.1.1-t7I1Y2._HcHTXS9UDP9YIcXptgKRPxR_chw7.NFjMmrw3f6IjYry38XeoXCfq9yv39BnqzziX9HBZHUJx.lm0zXiTj_ZYy.sy.0_82aXiKbMBGwlagSBOeQ.FACZoDxs; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:00.804
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=gN8GfWYIIwFw_9_Q9r95fEiREJhIA9bg6cPqcBukcZg-1798199641.2002287-1.0.1.1-MNXzYvBNjrNCEe2Y9wN7ITfffcTS72wUcHXmkZK3_slind.FFmuN7_aelYU57zPCbOhRDz4mvPeb3Pgtvuvp2qLmwq3aQxZM2p1a8hxu0xYat_o_PiZJvPzccaiP1KdT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:00.863
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=fOw_2eGX8YMlxC5qcmuHUbvzve9sBaBjBPN6XGS5_KE-1798199641.254389-1.0.1.1-cBOig_yQxmcQ0Y0P5SrFErrRcgPHh6bV4a4wpZov7hWlGUBvo8_G5h.Gs0gaahRP_Ri46VB2jlHipcD7UUI9TkPRyYNllCvIN2CTRH3q3PWbIzuW_Xeq2skgcHtbNR5U; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:00.926
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=9HC1EvorWMhzUOEEmpZUoK9ADHZcfYCbXE2iQbm1f04-1798199641.324765-1.0.1.1-DRNir9bUeHXt4dGx2erQ3Uc7w.5jW8n6vHZIrUffiWA6iKE8qcgAFBQlRkWUzenXReH7Sr0CLOyqhs7E6uhhMPZD2c21vGAHilwBoFyOFMx0i6YokEf90WPGN1pSKNKg; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:01.026
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=G.NTmYYYRRoanEM7WTwwZFv3NNn639eVQzvx1O3Fe4M-1798199641.412399-1.0.1.1-gMPIBoqADQdXLvFADIDzesLhUKHFg3cDgvFnspYHpapcIJupLdE6OSEVhVB90Jxut43Len8CM1YcO_HfrMG0BaxYfDuglUOCJZ1EbdVI.mEeqQodZ5i5hpz4PmjAAcEp; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:01.105
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=.roeUNF_J.ssJJ.NAm0wDupvJQLFFdF.CTAavKqoR04-1798199641.503049-1.0.1.1-_p8.VrgCQoVzQ_aK4idwgwEwXPULZv_ZTGnJ7pQsvuaFe6drZCZrAknqX9jsTyTbHjQUA7By2SDJGoSQLVY2Ms47xzwN_Axc96Vmfaahl8C_xrHGxHu1YSDNjKM.8pO_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:01.110
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=USl80UFoz8p97K6mOgX0cYswT9_95ihij__yh4_Mohw-1798199641.5045161-1.0.1.1-VTsH2FtCOKMbxbz_4Sm_p7FzxKNKpQ03pSgCOwSmigSM_cZrkCtQlTKH1Tq0cPH6QII9O.HNOtWSXrYWVGweeUY5cJzdkzAHZQc6o_kYfocpPpR9kl_CoY.MRb9N.xb5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:01.111
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=glKJjLLZrp2Lf_SfWLs_4byewB1_Uswf_x_ApkQ7PpU-1798199641.5044138-1.0.1.1-qGvmVECkEOGj2BEcCsYxRJf42WZ9GkJ3xOxcYCgcR8X2bHvOWdIkFoh31gaVGQQkvuaICH2rRy6h4QlSi0Jivc1phqOZCevCm18zaAlncsM.h8KImp7edi4nTS4.JVyQ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:01.117
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=Zm28qNYpS9aPxKa57ebHIuT52DhEYNyT1EQBrMRjfR0-1798199641.5049376-1.0.1.1-Jyi2jouXqUgFJF_F0EaKW5UdeTPwDjcEei5BsU07SbQAu6_ODkpDllLdqiLEG136J9GYpbucPzCKHaJ6bpFcpbGO378XOVvj0xCWCYrakiThm00tAwgS0rEDsJWz0BTU; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:01.226
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=utbfDG_c9PXSA5yFmlGKu74rtfvmA4qZjw3x3x_JAiQ-1798199641.6206372-1.0.1.1-JVgsxfEg_12AuWsJjs6nhwNylj05PjySPOCTzjuiplVm0I64GRYqgznm6g1UP0xhrO_FdyHpP8sMmP30R5NuLGGLYT.LgKhKbDEPQrD1Kg6G660ZDGHA76TMT..Xab2R; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:01.280
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=g7UwQy6KOCjWPC1iivOQrrJDCxVnaIiyM8CHPGVTIXI-1798199641.680009-1.0.1.1-s4NG56thF9HQX_CQ.dkYkYFC9X3vx5zC.eFdkWwvIwl4pBix.KImox16dj9j5flnzgoobeQM7vXKfoNTcJWaEcBmE.e_yq4tMLdZGDXIs.g_Nnxe_Icoa59RJA.tuP9S; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:01 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:01 GMT
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 17:24:02.016
+!MESSAGE Classpath changed for project: MavenProj01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 17:24:02.020
+!MESSAGE Boot project ADDED: MavenProj01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 17:24:02.021
+!MESSAGE Starting Boot LS...
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 17:24:02.022
+!MESSAGE Started Boot LS process
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 17:24:02.052
+!MESSAGE Classpath changed for project: MavenProj01
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:02.976
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=sh2CUt5BGaxcif9LoM_3RIhN5Ar14nBydtR9BVlNaR8-1798199643.368628-1.0.1.1-e9BgDGJay6TK2ia_RKZG.PEh5k3He22aeDSZShPoO6gLx7SDgtqxQr8IgGXOuUsEkmEfgiPD83jmXWaadBdWklmL0AHo9gwdmApvsj2ZGNI.Ew3J0QWqPQ0gUszTiu6D; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:03 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:03 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:03.106
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=.sYF9INvxB4olYV64SGAqs7d0u5_9xNHSdZT.LUoeso-1798199643.5064127-1.0.1.1-0tXxBa1jgsBGq7zfvCScdfpfsBGAnxh7skVvFShLLfVjBZxHaexQP9hH1iD63iN1Fu2jXVezgbz1TvmVgFaXqT8keYe6ZqVwWlrxfn1oeN6AbHb7cp7PKOaKoa072yxM; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:03 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:03 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:03.277
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=n2S2ax.lHtjZa1tTmZeto.NQITdubQNvLO4pB0Q3uBo-1798199643.6634128-1.0.1.1-8Sz0hc8YrsDIxOsaxHU78Dn0Y6Z_xqar0aezdPyyZzmkVALbCQC7O9H3aqB3bPXW8hUcS85Kw2fmlXmhtgPDxuN26lzklbhgP7w7.rvs7yqeXDaMi5OVIT8lu9SFK4mw; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:03 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:03 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:03.494
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=ur2aEmxmWQLvGGIDsgj_7M5ujn9YsaEkWniAKO3TEcQ-1798199643.8912728-1.0.1.1-g5YM9OLSb6kz2drApQtPObWO6xWIIhUaOKQ7ukGvFATCM842rtwZSqc5rvssIdp9qqHcyc8uV.tuzMKWdBjMqSeyLu3QDfwL3nN1DjKPpZmUDWfDURjmlHlxUPHvB_WV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:03 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:03 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:03.635
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=KE8s4TfQf3_w4N0lTqz5WLSMcbXTLLs945rWw788nwM-1798199644.0362337-1.0.1.1-L.g3LejGcO0Kttk2_ofSlP_fvrwprn1XFuoxRZbCHVcgT4ZWgU0NfLZxHs5uj3FN_OMbYMKIX84jvlrb_oSX7YT.bNPeu9AotGiWz376Wmd5jdwzAjM1UqEHsehBkGYl; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:04 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:03.748
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=FPsuqwZxUhkWrZYRNp_h2L9ruF8jv8PI4KAf3k77QI0-1798199644.142277-1.0.1.1-Taml11qUdlh5Bn_lCufAFd5tim0FONPyyHB_ivdUEkbO.Q54oXZ4ckvtVnytzqW03ZD6ICMMf2XN26BuCcIKahfketq0sIMfklC_.5pifLcrRRk_PfzIpDEL_DhMf_aZ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:04 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:03.842
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=lNU4znxtpEcYXjxX6eeEl6YtVkQLQnqgkydzC70hcEc-1798199644.2378747-1.0.1.1-MCkmw56B9rYe1iZrrPU60ZJo1QuvnKnyiFKLInBBlSrjfQOPqEt.Ys_wzVXPmpxUYRFGLF2XuKLBk19CFiXj_RIN1qQxIxT1dU7grF2tRYEiUk7ypaHhxCF92TsxyZhn; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:04 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 17:24:04.342
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=RXlYA.BrjqWunI1cTdvKtr5rq6CQ.qdrtoRRPIWyMGw-1798199644.735955-1.0.1.1-SaO_U6AUa0XIyA5z3cHYcTJsGTy1ajEvydVRKvSdWrPt83PyG9NeCtvbe7EIu1_HYguBc9GgIh3oOK29cLjpc71DjpZRyNU4uxqw12KHnLV7TC01qVfbF.ioBqr6IBdi; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 12:24:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 12:24:04 GMT
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 17:24:04.561
+!MESSAGE Classpath changed for project: MavenProj01
+!SESSION 2026-12-25 17:52:38.060 -----------------------------------------------
+eclipse.buildId=4.22.1.202405011620
+java.version=17.0.11
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-12-25 17:52:48.238
+!MESSAGE Both 'org.eclipse.jst.j2ee.core' and 'org.eclipse.jst.j2ee.core' register a package for 'application.xmi'
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-25 17:52:49.361
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-12-25 17:52:59.590
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-25 17:53:15.269
+!MESSAGE Logback config file: D:\Project\JRTP-DipuN-Project\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.6.0.20240217-1525.xml
+
+!ENTRY org.eclipse.ui 2 0 2026-12-25 17:53:23.708
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-12-25 17:53:23.708
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2026-12-25 17:53:27.600
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-12-25 17:53:27.601
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2026-12-25 17:54:03.894
+!MESSAGE Command list starting LS: org.springframework.tooling.boot.ls
+START:
+C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_17.0.11.v20240426-1830\jre\bin\javaw.exe
+-cp
+C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.springframework.tooling.boot.ls_1.54.0.202405011602\servers\spring-boot-language-server\BOOT-INF\classes;C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.springframework.tooling.boot.ls_1.54.0.202405011602\servers\spring-boot-language-server\BOOT-INF\lib\*
+-Dsts.lsp.client=eclipse
+-Xmx1024m
+-XX:TieredStopAtLevel=1
+-Xlog:jni+resolve=off
+-Dspring.config.location=file:C:\Users\dipum\Downloads\sts-4.22.1.RELEASE\plugins\org.springframework.tooling.boot.ls_1.54.0.202405011602\servers\spring-boot-language-server\BOOT-INF\classes\application.properties
+-XX:ErrorFile=D:/Project/JRTP-DipuN-Project/.metadata/.plugins/org.springframework.tooling.boot.ls/fatal-error-spring-boot_1798201443892
+org.springframework.ide.vscode.boot.app.BootLanguageServerBootApp
+--languageserver.hover-timeout=225
+END
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 17:54:03.897
+!MESSAGE DelegatingStreamConnectionProvider - Starting Boot LS
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2026-12-25 17:54:03.976
+!MESSAGE Started org.springframework.tooling.boot.ls LS process 19224
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-12-25 17:54:08.337
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\dipum'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 17:54:09.572
+!MESSAGE Boot project ADDED: MavenProj01
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 17:54:09.572
+!MESSAGE Starting Boot LS...
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 17:54:09.573
+!MESSAGE Started Boot LS process
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:02.382
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=T0dPFJSFq2LIns6JuVt9J8R1XMGv5wuurw2HIaM5sck-1798204803.180162-1.0.1.1-xk9J9R028.IVD0xL9DmYSrOlDtyPb56IOo5qPZwKDXMWYAhswS.Qs2Ul_OaXU8q51ojTvEt3a0rX3ptFDgGLS4oasokKNqUO4C8sQNUXrxYWhUqt2vsvEZMLykkavCiR; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:03 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:03 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:02.599
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=3SBBn5Yl9F.UrRSI.m777TaCn3Kwmmt4rx4H.Y0YIc0-1798204803.4185827-1.0.1.1-0izKj08851cA5n4NAPbY6ijqiJVgxk959_Jw7.QlI1dERloBXNqd3KAvfhDAISvF.x1t27wLnwBWb2BctCWPsOjKvkacdUHsedCtSzfVP7x5SJBSviM4fZa9o_lxRHbx; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:03 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:03 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:02.763
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=s0OYOaDEfeYjp4ZkoXfrPgWM_BV.cNk0v2LajtNBvlk-1798204803.575464-1.0.1.1-0z_BW_br5G86XMhgEEcLSpY2zCS_jugEeU7fvlBRdxB1K2bFIUYeTkOemZp_fsIhiH7jN5I2jUaYznHs5ERh5aKwastuV5NoiTsZZN1kBA9zpG5v_EAxc66VlwGLrMi3; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:03 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:03 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:02.880
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=Y_GPJrFHh59cfnuFfIyBMWNeEWGP9uZtsK33wGZ0W4Q-1798204803.6989338-1.0.1.1-gcdV5TVJ0sJVdlS26nK4tHBSyExlWEgO3S0blkzZkFm0vu0BH.ORcaBjwaVm.UuR3c87RbqGV_WhvePQxpWNsaZY7hCE72U410RBuRD9z8MFfGoxEcajto2NP5yLiam6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:03 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:03 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:03.106
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=nbkTH4DJXeHViSeSNIr8vxGhqgzzlPuEkxDs8LjZxvQ-1798204803.9222693-1.0.1.1-cFelpR4cZaKqUaxJgiXR8eJ3B7ubqM3NNzHM35XOskFN7qUplLM9nuLR5Lf2ca4uhwDFoiQKWcDSniqfXFd4MdKaTTvYgFJJ7E6MGWHK8gVH0X87j7P_B0fZ1onqC4ri; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:03 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:03 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:03.197
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=YY304clX1y5KEsvZjBstvalhIVMo7ZyTTEUO68UyBCU-1798204804.0192623-1.0.1.1-mCU_Al0jN5uUVP2wbNKpdr3iSKc.8Ec4pNys7TYyWwE9vgf6zq5ZFN6Y7P_evqgO2LAawi0dqjmtAA7hPARzyQxUXSkoxIme_ccImVGX2jEefKXgCHUxhlIfXuVElhii; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:04 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:03.406
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=O.W70lvnfA8z5pEAMw_1YhiCeMShsthtzByDZmwPuEo-1798204804.2282665-1.0.1.1-Tj_k3v6ftBCgI3jW4Tn0Lll9AUFf_b06ItVQOC.9t_.Z4EjXvfz3FOy1lbHfQB9UVsH8sgy8yWpb.YP7n47BpEpWopyhdGc2deCCtMwFDkzxnh_dGy.IuU416vSOSoy7; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:04 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:03.535
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=xXRH2XqV2_vZ_.50.sfzfnNXh_I2b8PTnsdDekklyfY-1798204804.3504055-1.0.1.1-V1ILg7PBI8Kdgt0ewxItncyxYheoIVGlVbrwuo07Io5_UaCyrKMNipaDahJTGE4TzI7XavoF6TzD5zs6C2mOCc9gzrKeu6pp7qzHlVUczAbOxvNTjATypa5Qk4CW2.UG; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:04 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:03.697
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=Fa6wOKKQ22AY47NarK4JP47CWi2kS7FHCDNd5BEWvso-1798204804.511146-1.0.1.1-Iee5n98k6OpaFi5ZMvNjLeAcZDHccPf.uJkQW1ryfETi5ztusnFWB5kTPG6u2oAU0bDE_oOv5WGvUj3vc.VV32Lh7FwhigT0jdi3Iubt_OtJoDozbG7cFUJTQAKtT6xl; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:04 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:03.802
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=hRVZ1vNCJ3Mhrmz.yoQBtnWFc8Go2zCMmUwGVtmw9rs-1798204804.618331-1.0.1.1-i6jD153YPLWjLhOKtB8DkPjd35H9tHXMTPqQjzvvJ0rp4nFZQWsKHObpOoEQYvn2CEp7LotbmYCpX9GO2rrtPP0rvxdaM2JetH5IUAEZ.xwEdkeWUmH5sfqvRzGO2k9M; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:04 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:03.902
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=EItp9yqQwSQnmnk0QZ.Ga2Do3t3YfUHQWe18.3M44uo-1798204804.7248945-1.0.1.1-bZ65jNPQXNH.YuHvEvkYNZaNfisxqlzgD1.nJJOuHwuK0K73I60ntBvr46cbXfIQwbubw7HzVUNPdW.oW3USFeTxKY3sdshmiWliRjtxwkVQHLXfniBBxrfOsVE12sHd; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:04 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:04.008
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=I3vMPJUIRTxEGCdsHt1GKfz3EdrDR.wK2ehyluwQK5c-1798204804.827613-1.0.1.1-4Iz_ZNM4ZRd6X.MpDo2GYCsUeN5W5GzhWWsi60ftqnY1J0yOpiJwF_uqPcbKfJX3wdAZ7xO8Si46uB_4FCc47JcIvW1rCEbyT2xJyJOmmCUi6HNOoU37znssZdvEtVNO; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:04 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:04.396
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=en4rOCbQhBhYudEcGJSWE15IW3FoEo01fnzKdec9v7w-1798204805.217068-1.0.1.1-gdf353VYbIBtjfbikVeHX_r.a5muqtwJ6014GFs8Uciu7p7bSyA3aAIPHUTYIUTyNDbruSM_2w_w4IZdAxSnfmaMH6LUMxfELYD2Ul8sGUKlAYMGRkT0AepkbVNxNOQo; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:05 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:05 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:04.644
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=ks7HLxlkl9Frv6POHewfr19L7KaE33uJSlHN384bJb0-1798204805.4560916-1.0.1.1-Au3rOmnUmhi2OVzzdUdbvey5RCN6iYgfukrjPs2F3mXJL6O2eNVXe5ZuwkpSXg1mXC_HYboS3KqXLm10hHTOKi0tPw8MJVnxTJip5M.c2BUyYCFqVsFVrBFDL2MIaG2c; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:05 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:05 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:04.799
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=6msyYKjRx7zUyQTiDeqLhsUrls25cckNka1I0Ja9SNA-1798204805.608367-1.0.1.1-e3ywoClWQXLtZ4HLyGIJQGD.GGeYax22s8v_P4H_UFbcQoiTvu95bBqgoAz10iCdpGFW53nHhzjNsce_Shsw9jdPPRYx8dAdsjuUPXGCDCXMIQnnrxLvFlYh8eaV.NdU; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:05 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:05 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:05.088
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=4uIfjYZUNwNHxdAGj13CT0Ih5ybTI8AmrxTYuPkVYuY-1798204805.9074569-1.0.1.1-ut9tAnj69uxFIqDTScJ8RfMx8KuCsP2v4ooNkvf2tg4sJXy3mfmEwm4AQfHBn5t9LA5.J6f.273UzdVc_DUrpPa5M1AFkQAdHmYmIg1gJQPZta5kM2aUuI_bPwzaXe.X; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:05 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:05 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:05.256
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=VTjJG.ZC3tYNksot17CM72.6FMsWBWwXMOGsh7dcSyI-1798204806.0718608-1.0.1.1-c5OSr3ON5Nom5zCHAeBO_z50x0OnzzIjbCJGvvCcpZbHdBYAbrKVvM9t9JzsFoZUULHuo8mXeHjc4zvpDm4O7OzlzVxoF9nJtVWJjJuYAFfSaT5iBcQsxW.ZL2qCbuT5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:06 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:06 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:05.568
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=oH3aywLKWiXqTqFXfWYLYCHH8Y2V.IGz7PcFYzkdEkI-1798204806.3807592-1.0.1.1-BMgWe5mAId0jW4nwLlZK1Z1wtKzgKd7VW14T1R_ZOyPKjnQJgCVkzZC0N.VCeWoL69i3NCadkmnIhh.KfoV8E0Gto_ya8QbguTuZEQzDb7EPD3wertlOV5_6ttwO0.mz; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:06 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:06 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:05.656
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=uVgAiScVs2AxBVy4bbpPk_HL5wHCt5ivnVDtNHO3FOA-1798204806.4736657-1.0.1.1-qLvvJEi9KWLvMoIjOoxNFsHxrvk30rjpEzYNazXbp4ZSIjyMHPfqGPrv2_A_tFsWbUyirfFrt..zLiW1yfGafHZxDWq8K3dBTKACJ0CB8o.1tWq8t9H4X9Fwd5EDWseb; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:06 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:06 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:05.752
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=bZOHGD59aVmrtQB1zyCIeL1ca5MXtypjnSZjt2mGsjY-1798204806.571398-1.0.1.1-PSKpgeZm6JRizUdEPf0Xa2ca6ybM2H1sqh8yJQMRDVE5XMC6iUgThtHzII2_6NPfCDep.TaHJKwuYDFZOO8ZAa6XJSjHmcZlipo06qTJ807JBJI1LfP6KUudJkT9vh3h; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:06 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:06 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:05.944
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=lLghB9xELQXE1M9kCy0Wnaw6tmXQ89J.1MFcjD6_nNI-1798204806.761442-1.0.1.1-1r4nFgvtcBun5jChOgOlmSqyb2TcLOPQBZ064noihrw44uSjHUgNjm.r.eFvlKtKWJQLeKEVrZvzwwMcf6FrdEk03fHg9GQo.Pl5h9AZyhzq4o3eqaGv2l0QzweXodd.; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:06 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:06 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:06.511
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=fn1KEGu8o8l2eLh65PJL5wxo7c7NhKvxgjJ7dr7vnZU-1798204807.2158499-1.0.1.1-Y4SS9Ze1kSlA6Yexi5sBYqmmoscEA3DsepwRPL3Y.TvkuXP2QMj2Ld_arr8SFZx_WCxZ2w5p0eUWkpVneJobUNDSVSrEPu2k3J5oETjMB2.ppSHa4vqwfRFABA4_srPA; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:07 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:07 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:06.861
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=KnkEpXJ3phkyhUipDZZ1x_1pNgMaU98.hxm5uY1rgJ8-1798204807.6802912-1.0.1.1-GK71SgcU.3iRS66GpmlelE3Lpy.KH.ZFAhjaw6vKIuT8KwzNDTB3oLzHU7H3wiucblJg.md_opcy.2xI7xqjrVtTNUwHNacTxqXO.wSwZIOR.h4HRTylCUBoWK6fGbfD; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:07 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:07 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:07.051
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=Sf7JP.ChGg7Ll89a4i0hAxj3x3oWAt1li.Q75JsJRxE-1798204807.8165536-1.0.1.1-qbxkcBuIr02S8IQnliiEZNL5Y1HyOnIvOrDShiwMd.YIIIFLRTEcN9gknQn8NYrNNWcBeeCo5avgFsttN.lKnuyDvehR44GiMgsfHzo5yi8z7EN.mM0iB4WAlwxriP9Q; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:07 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:07 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:07.590
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=QV3XCtPkR1VN7PEZvYh0jTA8RvSRV45_e0FypQvNMQI-1798204808.2913606-1.0.1.1-8EDIlbuqqLv78vYk24_xSor5_ZcKFCVMAtvil1XAnau4nLnIFt2Z1vZPdA.WkqulKVVZ5IAaVM5FjPPVmj1n_VAW56Ank0Ew5FiW5uhjuB_ncBGZ4jgvspDVchK6MyS3; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:08 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:08 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:08.731
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=js6WMZGpeawioHVdg8H8fyCjbTuox8dL5lBlJpISOtM-1798204809.532333-1.0.1.1-DG5FbqRh2agT7wT7s78io6cJ3olbTkRjYFunxZlDQdo11aU5kg7UPOZwzetoPx9u0qUNXRAO._DV5aFioNmy6Ex5vWfCM9iz..bnAmkPEQ3N0mjGdUxa5jNi.8LLu0VH; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:09 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:09 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:09.044
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=52rxJYL4.FAtGK3byp0lbcCI4honPsiqXAkrfpWqvvA-1798204809.751525-1.0.1.1-AKr6gMBbx9VzJPl1JiRUBFXDgAE2uAVRvZyENNv6bWsF.aIOTC2wyu8A0emadD113.hPEkOQVJPcjotLFFzCBNckpFt6OsIXu0doGGNPxwot3.NTlb5TVMSDWLLNudt9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:09 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:09 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:09.333
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=.YSxn49XtpfNYXbvA5vxqm5dURi2UJztJa82ucy4NYE-1798204810.1318033-1.0.1.1-U3QQbyDvsZJ..XSrC4TBVH_Ik9HVjEEEWB4IayH2EzKK.OMfvjuthYuALYQKII.WNkPk9NcnfvuADoinb5b2NY8Y72gJlaFzam9tcnwkKC4kuliNvQyE5kKC6MpjIfdT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:10 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:10 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:09.555
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=iTkdmQkTRAEN9YZhrOQJRYZ.I8UEMzBrPvkyz8Kp.0w-1798204810.3621113-1.0.1.1-eZ04_jBf0YtjoBwOl5J9x4V9VHP2uuHfklJbQM_EGgJupV7eqz_.b04uzLKJbLXExPMNpniroqiJmD5ty.31FJ_9jMVPcfkCBka3yqCKECiDueeyJGaNZlgvx0vHe3LD; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:10 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:10 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:11.039
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=X9Y53.qLphrh3lqJQFtCx8roKXboHIkp4HWwZ6jg4AM-1798204811.8567076-1.0.1.1-V_4BPCr80fg4IVL.8QaAodSlJ.q_DZQYwgoUH0SlXANayOrVxuATdoGGZJ51cRqDb1EDxh4_x6cfGMTJ13NaILg28ednLG11Mj5YIXrrwgkfswvFnHJdP3nMdmDrwJnV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:11 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:11 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:11.353
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=KgmWAn5FY8d_r3mPOI75c_7yEcuA7TFCDUeL12ivnEk-1798204812.1745615-1.0.1.1-gSANip8pvowRiVbcLvvdhbJHybIevYUALrS6_bbkMF8hELM.cpcMcYuTROEA6uqCiAgK3tmbkUcRseTmItIAEhc69ovUSpYRfbiB8EFZj.YVTA9tUtsgeibq3NGAWvE1; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:12 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:12 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:11.531
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=_5nfBghUqX60GF61aG8Xrxeau9l6kYfcNjTZPYgO0Yk-1798204812.3434644-1.0.1.1-jAcmEVU3QpkA_tpbvtzyYeXF_6LV9kejp2YWipSSpZay2fe3fibHIykcvkjzS.XTwXQR9U7QTnwaMw5J9TCZVmV4I9.0VnD.JXl8XHM3x1DyaUmRL7tt7BnPTOwY08vN; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:12 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:12 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:12.212
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=e_hbmcEZzXxaQKZNqMyBGhm2HmYbXLSEYJZsYPilaWk-1798204813.007412-1.0.1.1-72uLaxJ.LBLVRy6kuI0ovptL6W_F2ngan544kwSX3Io8tESL7WmwKDX4fBXvJekPL5U_VaURef.ToaoILjOBkK81j8S3Yd.73A2AGX05CgH_8mB4GLUeO71FgE1jbs5M; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:13 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:13 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:12.466
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=koLXLzUKrF3K.4pumIGLjenmA6TnM71mfggxy9gHa.U-1798204813.2780306-1.0.1.1-aHRy9b9BGStPGhnTeRpw4ac6YpqfDGtcTl12HtaJWdP0s_KbHF8_8omAeiuFPFIRGAVwDmWHPK0my6fhDDXs_x1J34pRNfxzoAPLQJhHm9CvATQCpJ9PaNYbtiHxOdDR; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:13 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:13 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:12.863
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=bdglC5APxDnLIP6CiO.xNOQzqBE5tYuavxF5XOvTThM-1798204813.6780086-1.0.1.1-PNGxXPAM2s3OOCw64fUovT1pOVY6y6CmNhe0yP8zrt4vuPB6TGGiA.uIm4EFhX.bXasgvbfP3SEq2nc2x3Lq41dUa28xnP_0kShakaIVJOmBvmCIM5rJpMFLqmtzzP3J; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:13 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:13 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:13.073
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=Ls.J7f1HxVCmur6ovL9St4K_gWSuazJEia8HCsaa__E-1798204813.8853009-1.0.1.1-doANS1DdHETdgcXIKOIj4qTB0bOcDVvz4CiFcqQLaFzNTFo_RXubxq.I0TNwCfY4TGskFpodGExHn4ZdaT3GLra_FDbYVFwZwlkzbz57CWxwIV2dlZmr4bfq0Lud66.F; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:13 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:13 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:13.556
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=ioaMou7AwJi5WYpvn_ZF_kLdFQzx9Grbwie3Ubs3jIs-1798204814.364585-1.0.1.1-mnG7TnJwxgtsORCSeRhvu1El0hL0jlKpSWkDs0q.urvBezbapg3WSrl9dy2XpMkPa4BAZx6t8BYFJzcC2NKD6ONC_w9miQp3ECnQC409Wsm5BePE7vyM.WrTfabOQpOU; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:14 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:14 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:13.695
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=4OTh5PdOzKbDNOY9cyy_B0Ihf9i9p4VU9dj0uKZe3_c-1798204814.4803832-1.0.1.1-MdGXcNv3Wn2J4oBnx.05jNiL8FJ6bj02EzExN.4BTMMhcUWKOGLggkT8h.XT25cmuShI12r7D9CKBAiJRV3UOxLmdZyz8piVrW0omKGxDzQ4ohrkX4uP3Q43qTf8qRrm; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:14 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:14 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:13.986
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=.0LqCaNXf9qloT8thqH8SeX.t5QAlP_LvXxcON3CAIE-1798204814.7993546-1.0.1.1-RQr38pBF6cUrlAypkU3jYSpB2kL864rCvC2vNC5uC.xkzli6KtIPBG5Owb51Fzt9Kz6_LyQqjaM80LXJfX3.xwyMzn3jlGe47ql7.AZR3zr.pFk6UgCzZTXu28_3ZbVy; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:14 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:14 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:14.142
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=8Yz.OeBsBXRyxYK8_u5jvOtjoFVjPMKwZ6qcw2I6WEo-1798204814.9197958-1.0.1.1-wXJ7F9X6qiPeUJLqAta2LmurI7DL5G2Z9_ZgFXovoNf4NCV44MZzACgQVZlk1aRMs48SI8p90jrBii4dlLdjs9XKLx4ztClqV2S.KTwjleF1wlcyVUwPFgYEgbPki5Vv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:14 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:14 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:14.418
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=87zSvseMnkbocqjmmuAW7BKa_uuiz7A0EVxFFR_.Ls4-1798204815.2372236-1.0.1.1-NO.xOxB7SXtjp2IaHakwpV.u97jgFshrc0p.CYa8NV_4M1_jwo2PcplMK92qTQSHJznt5LhMHKOR3gfLgYOTLr9iU_UmiXM9tQdF7GX1FtLYHrkUcmGkvbkJ8SkPECr3; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:15 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:15 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:50:14.521
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=fv7UcrtQIHf.PbRQIQTWuWOU2MYZvzuDL.UG9PHwk5o-1798204815.33909-1.0.1.1-nfKK.zRILNPsGeNcrN7s0T0EWpEddHYYrJy8IKfvYMrB1vHokp91NmDFJEKSlD8WuA4mgM0L1K_fvbqd0099e14macKp8lPKyBZUediKaGVGYA923NDh7HJ03lC3ajKD; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:50:15 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:50:15 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:51:14.753
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=ou66.XTzLHQlpcNIPrN3iQu9JbNYIEXGiAUmZx.jr10-1798204875.5131967-1.0.1.1-2ml9EVGR.FIHYlmhF7VbWGAf8E4ofeZFeXQh2TWnwAZWXsObbi75QapweROu737OCZrQiTlZkKqW_z5gLd_SvZ4_Kdh5Aw2CWMg6ju2yyLIAOXyfwxbMUZ3U0ilZ1IeN; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:51:15 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:51:15 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:51:14.807
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=w_I.NvOqWxGXwGPxF40UM_lholXnq5Tt3ifeCV_J1oo-1798204875.623722-1.0.1.1-8Ay9jlyAmabflDxvxd4KgU9OW1I8UCpYB4dMyaFxAmj4gbB5txocxX72P_hNHj6c0.Faf8wCSn_GXyQPqJhZzdpC1m5trrLInx0prd1m7OyIZT0sDlEzABxRDyIMRGBS; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:51:15 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:51:15 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:51:15.238
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=n059AG3Up7rWcHGu2VcgJUddFMELgjQtachOJ0Tb5RA-1798204875.801931-1.0.1.1-aclEYUfhZQYNeVvFjrGg0KXTrKds9yyjyF1Ie_J8Il2dvltVQvpBHvVTaK1_2NM_NZeAAXzUs2uqcUN2J87offKj_vinyMPlodLdT6AvYs90IjcMk.egsas.vI95gG6m; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:51:16 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:51:16 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:51:15.240
+!MESSAGE The POM for org.codehaus.mojo:exec-maven-plugin:jar: is missing, no dependency information available
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:51:15.551
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=uVBfOTN7f4bO7S2imZbdDOdi6LW9TJPD.vnxzIqotHw-1798204876.0880148-1.0.1.1-ntathPIkNuu8CJar9iNtluVZecFbGJWxQWOauTqiQOx7wmvoMdd0Lidl7X9qmoEexc8A5X2RBBl0c0swcf9saLxh56L9Li4_OqgQlXftP0xDocKKIGvNebFWKctZIDGW; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:51:16 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:51:16 GMT
+
+!ENTRY org.eclipse.core.resources 4 2 2026-12-25 18:51:15.554
+!MESSAGE Problems occurred when invoking code from plug-in: "org.eclipse.core.resources".
+!STACK 1
+org.eclipse.core.runtime.CoreException: Could not calculate build plan: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:549)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.setupMojoExecution(MavenProjectFacade.java:543)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.getMojoExecution(MavenProjectFacade.java:525)
+	at org.eclipse.m2e.core.project.configurator.AbstractCustomizableLifecycleMapping.getBuildParticipants(AbstractCustomizableLifecycleMapping.java:71)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:107)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:292)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.apache.maven.plugin.PluginResolutionException: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:140)
+	at org.eclipse.m2e.core.internal.project.registry.EclipsePluginDependenciesResolver.resolve(EclipsePluginDependenciesResolver.java:47)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.lambda$getPluginDescriptor$0(DefaultMavenPluginManager.java:183)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.lambda$get$0(DefaultPluginDescriptorCache.java:72)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.get(DefaultPluginDescriptorCache.java:70)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getPluginDescriptor(DefaultMavenPluginManager.java:181)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getMojoDescriptor(DefaultMavenPluginManager.java:271)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.getMojoDescriptor(DefaultBuildPluginManager.java:214)
+	at org.apache.maven.lifecycle.internal.DefaultLifecycleExecutionPlanCalculator.setupMojoExecution(DefaultLifecycleExecutionPlanCalculator.java:155)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:547)
+	... 27 more
+Caused by: org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:473)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifacts(DefaultArtifactResolver.java:261)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifact(DefaultArtifactResolver.java:243)
+	at org.eclipse.aether.internal.impl.DefaultRepositorySystem.resolveArtifact(DefaultRepositorySystem.java:278)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:138)
+	... 37 more
+Caused by: org.eclipse.aether.transfer.ArtifactNotFoundException: Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.eclipse.aether.connector.basic.ArtifactTransportListener.transferFailed(ArtifactTransportListener.java:42)
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector$TaskRunner.run(BasicRepositoryConnector.java:417)
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector.get(BasicRepositoryConnector.java:260)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.performDownloads(DefaultArtifactResolver.java:537)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:449)
+	... 41 more
+!SUBENTRY 1 org.eclipse.m2e.core 4 0 2026-12-25 18:51:15.560
+!MESSAGE Could not calculate build plan: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+!STACK 0
+org.apache.maven.plugin.PluginResolutionException: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:140)
+	at org.eclipse.m2e.core.internal.project.registry.EclipsePluginDependenciesResolver.resolve(EclipsePluginDependenciesResolver.java:47)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.lambda$getPluginDescriptor$0(DefaultMavenPluginManager.java:183)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.lambda$get$0(DefaultPluginDescriptorCache.java:72)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.get(DefaultPluginDescriptorCache.java:70)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getPluginDescriptor(DefaultMavenPluginManager.java:181)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getMojoDescriptor(DefaultMavenPluginManager.java:271)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.getMojoDescriptor(DefaultBuildPluginManager.java:214)
+	at org.apache.maven.lifecycle.internal.DefaultLifecycleExecutionPlanCalculator.setupMojoExecution(DefaultLifecycleExecutionPlanCalculator.java:155)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:547)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.setupMojoExecution(MavenProjectFacade.java:543)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.getMojoExecution(MavenProjectFacade.java:525)
+	at org.eclipse.m2e.core.project.configurator.AbstractCustomizableLifecycleMapping.getBuildParticipants(AbstractCustomizableLifecycleMapping.java:71)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:107)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:292)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:473)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifacts(DefaultArtifactResolver.java:261)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifact(DefaultArtifactResolver.java:243)
+	at org.eclipse.aether.internal.impl.DefaultRepositorySystem.resolveArtifact(DefaultRepositorySystem.java:278)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:138)
+	... 37 more
+Caused by: org.eclipse.aether.transfer.ArtifactNotFoundException: Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.eclipse.aether.connector.basic.ArtifactTransportListener.transferFailed(ArtifactTransportListener.java:42)
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector$TaskRunner.run(BasicRepositoryConnector.java:417)
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector.get(BasicRepositoryConnector.java:260)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.performDownloads(DefaultArtifactResolver.java:537)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:449)
+	... 41 more
+!SUBENTRY 1 org.eclipse.m2e.core 4 0 2026-12-25 18:51:15.561
+!MESSAGE Could not calculate build plan: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+!STACK 0
+org.apache.maven.plugin.PluginResolutionException: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:140)
+	at org.eclipse.m2e.core.internal.project.registry.EclipsePluginDependenciesResolver.resolve(EclipsePluginDependenciesResolver.java:47)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.lambda$getPluginDescriptor$0(DefaultMavenPluginManager.java:183)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.lambda$get$0(DefaultPluginDescriptorCache.java:72)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.get(DefaultPluginDescriptorCache.java:70)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getPluginDescriptor(DefaultMavenPluginManager.java:181)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getMojoDescriptor(DefaultMavenPluginManager.java:271)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.getMojoDescriptor(DefaultBuildPluginManager.java:214)
+	at org.apache.maven.lifecycle.internal.DefaultLifecycleExecutionPlanCalculator.setupMojoExecution(DefaultLifecycleExecutionPlanCalculator.java:155)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:547)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.setupMojoExecution(MavenProjectFacade.java:543)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.getMojoExecution(MavenProjectFacade.java:525)
+	at org.eclipse.m2e.core.project.configurator.AbstractCustomizableLifecycleMapping.getBuildParticipants(AbstractCustomizableLifecycleMapping.java:71)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:107)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:292)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:473)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifacts(DefaultArtifactResolver.java:261)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifact(DefaultArtifactResolver.java:243)
+	at org.eclipse.aether.internal.impl.DefaultRepositorySystem.resolveArtifact(DefaultRepositorySystem.java:278)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:138)
+	... 37 more
+Caused by: org.eclipse.aether.transfer.ArtifactNotFoundException: Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.eclipse.aether.connector.basic.ArtifactTransportListener.transferFailed(ArtifactTransportListener.java:42)
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector$TaskRunner.run(BasicRepositoryConnector.java:417)
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector.get(BasicRepositoryConnector.java:260)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.performDownloads(DefaultArtifactResolver.java:537)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:449)
+	... 41 more
+
+!ENTRY org.eclipse.core.resources 4 75 2026-12-25 18:51:15.570
+!MESSAGE Errors occurred during the build.
+!SUBENTRY 1 org.eclipse.m2e.core 4 75 2026-12-25 18:51:15.570
+!MESSAGE Errors running builder 'Maven Project Builder' on project 'MavenProj01'.
+!STACK 1
+org.eclipse.core.runtime.CoreException: Could not calculate build plan: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:549)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.setupMojoExecution(MavenProjectFacade.java:543)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.getMojoExecution(MavenProjectFacade.java:525)
+	at org.eclipse.m2e.core.project.configurator.AbstractCustomizableLifecycleMapping.getBuildParticipants(AbstractCustomizableLifecycleMapping.java:71)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:107)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:292)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.apache.maven.plugin.PluginResolutionException: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:140)
+	at org.eclipse.m2e.core.internal.project.registry.EclipsePluginDependenciesResolver.resolve(EclipsePluginDependenciesResolver.java:47)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.lambda$getPluginDescriptor$0(DefaultMavenPluginManager.java:183)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.lambda$get$0(DefaultPluginDescriptorCache.java:72)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.get(DefaultPluginDescriptorCache.java:70)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getPluginDescriptor(DefaultMavenPluginManager.java:181)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getMojoDescriptor(DefaultMavenPluginManager.java:271)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.getMojoDescriptor(DefaultBuildPluginManager.java:214)
+	at org.apache.maven.lifecycle.internal.DefaultLifecycleExecutionPlanCalculator.setupMojoExecution(DefaultLifecycleExecutionPlanCalculator.java:155)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:547)
+	... 27 more
+Caused by: org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:473)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifacts(DefaultArtifactResolver.java:261)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifact(DefaultArtifactResolver.java:243)
+	at org.eclipse.aether.internal.impl.DefaultRepositorySystem.resolveArtifact(DefaultRepositorySystem.java:278)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:138)
+	... 37 more
+Caused by: org.eclipse.aether.transfer.ArtifactNotFoundException: Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.eclipse.aether.connector.basic.ArtifactTransportListener.transferFailed(ArtifactTransportListener.java:42)
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector$TaskRunner.run(BasicRepositoryConnector.java:417)
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector.get(BasicRepositoryConnector.java:260)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.performDownloads(DefaultArtifactResolver.java:537)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:449)
+	... 41 more
+!SUBENTRY 2 org.eclipse.m2e.core 4 0 2026-12-25 18:51:15.570
+!MESSAGE Could not calculate build plan: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+!STACK 0
+org.apache.maven.plugin.PluginResolutionException: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:140)
+	at org.eclipse.m2e.core.internal.project.registry.EclipsePluginDependenciesResolver.resolve(EclipsePluginDependenciesResolver.java:47)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.lambda$getPluginDescriptor$0(DefaultMavenPluginManager.java:183)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.lambda$get$0(DefaultPluginDescriptorCache.java:72)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.get(DefaultPluginDescriptorCache.java:70)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getPluginDescriptor(DefaultMavenPluginManager.java:181)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getMojoDescriptor(DefaultMavenPluginManager.java:271)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.getMojoDescriptor(DefaultBuildPluginManager.java:214)
+	at org.apache.maven.lifecycle.internal.DefaultLifecycleExecutionPlanCalculator.setupMojoExecution(DefaultLifecycleExecutionPlanCalculator.java:155)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:547)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.setupMojoExecution(MavenProjectFacade.java:543)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.getMojoExecution(MavenProjectFacade.java:525)
+	at org.eclipse.m2e.core.project.configurator.AbstractCustomizableLifecycleMapping.getBuildParticipants(AbstractCustomizableLifecycleMapping.java:71)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:107)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:292)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:473)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifacts(DefaultArtifactResolver.java:261)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifact(DefaultArtifactResolver.java:243)
+	at org.eclipse.aether.internal.impl.DefaultRepositorySystem.resolveArtifact(DefaultRepositorySystem.java:278)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:138)
+	... 37 more
+Caused by: org.eclipse.aether.transfer.ArtifactNotFoundException: Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.eclipse.aether.connector.basic.ArtifactTransportListener.transferFailed(ArtifactTransportListener.java:42)
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector$TaskRunner.run(BasicRepositoryConnector.java:417)
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector.get(BasicRepositoryConnector.java:260)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.performDownloads(DefaultArtifactResolver.java:537)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:449)
+	... 41 more
+!SUBENTRY 1 org.eclipse.m2e.core 4 0 2026-12-25 18:51:15.570
+!MESSAGE Could not calculate build plan: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+!STACK 0
+org.apache.maven.plugin.PluginResolutionException: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:140)
+	at org.eclipse.m2e.core.internal.project.registry.EclipsePluginDependenciesResolver.resolve(EclipsePluginDependenciesResolver.java:47)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.lambda$getPluginDescriptor$0(DefaultMavenPluginManager.java:183)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.lambda$get$0(DefaultPluginDescriptorCache.java:72)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.get(DefaultPluginDescriptorCache.java:70)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getPluginDescriptor(DefaultMavenPluginManager.java:181)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getMojoDescriptor(DefaultMavenPluginManager.java:271)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.getMojoDescriptor(DefaultBuildPluginManager.java:214)
+	at org.apache.maven.lifecycle.internal.DefaultLifecycleExecutionPlanCalculator.setupMojoExecution(DefaultLifecycleExecutionPlanCalculator.java:155)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:547)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.setupMojoExecution(MavenProjectFacade.java:543)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.getMojoExecution(MavenProjectFacade.java:525)
+	at org.eclipse.m2e.core.project.configurator.AbstractCustomizableLifecycleMapping.getBuildParticipants(AbstractCustomizableLifecycleMapping.java:71)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:107)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:292)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:473)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifacts(DefaultArtifactResolver.java:261)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifact(DefaultArtifactResolver.java:243)
+	at org.eclipse.aether.internal.impl.DefaultRepositorySystem.resolveArtifact(DefaultRepositorySystem.java:278)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:138)
+	... 37 more
+Caused by: org.eclipse.aether.transfer.ArtifactNotFoundException: Could not find artifact org.codehaus.mojo:exec-maven-plugin:jar: in central (https://repo.maven.apache.org/maven2)
+	at org.eclipse.aether.connector.basic.ArtifactTransportListener.transferFailed(ArtifactTransportListener.java:42)
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector$TaskRunner.run(BasicRepositoryConnector.java:417)
+	at org.eclipse.aether.connector.basic.BasicRepositoryConnector.get(BasicRepositoryConnector.java:260)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.performDownloads(DefaultArtifactResolver.java:537)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:449)
+	... 41 more
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:51:15.712
+!MESSAGE The POM for org.codehaus.mojo:exec-maven-plugin:jar: is missing, no dependency information available
+
+!ENTRY org.eclipse.m2e.core 4 0 2026-12-25 18:51:15.729
+!MESSAGE Could not calculate build plan: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+!STACK 0
+org.apache.maven.plugin.PluginResolutionException: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:140)
+	at org.eclipse.m2e.core.internal.project.registry.EclipsePluginDependenciesResolver.resolve(EclipsePluginDependenciesResolver.java:47)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.lambda$getPluginDescriptor$0(DefaultMavenPluginManager.java:183)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.lambda$get$0(DefaultPluginDescriptorCache.java:72)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.get(DefaultPluginDescriptorCache.java:70)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getPluginDescriptor(DefaultMavenPluginManager.java:181)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getMojoDescriptor(DefaultMavenPluginManager.java:271)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.getMojoDescriptor(DefaultBuildPluginManager.java:214)
+	at org.apache.maven.lifecycle.internal.DefaultLifecycleExecutionPlanCalculator.setupMojoExecution(DefaultLifecycleExecutionPlanCalculator.java:155)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:547)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.setupMojoExecution(MavenProjectFacade.java:543)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.getMojoExecution(MavenProjectFacade.java:525)
+	at org.eclipse.m2e.core.project.configurator.AbstractCustomizableLifecycleMapping.getBuildParticipants(AbstractCustomizableLifecycleMapping.java:71)
+	at org.eclipse.m2e.core.project.configurator.AbstractLifecycleMapping.configure(AbstractLifecycleMapping.java:100)
+	at org.eclipse.m2e.core.internal.project.ProjectConfigurationManager.lambda$6(ProjectConfigurationManager.java:503)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.project.ProjectConfigurationManager.updateProjectConfiguration(ProjectConfigurationManager.java:497)
+	at org.eclipse.m2e.core.internal.project.ProjectConfigurationManager.lambda$4(ProjectConfigurationManager.java:425)
+	at java.base/java.util.Collection.removeIf(Collection.java:576)
+	at org.eclipse.m2e.core.internal.project.ProjectConfigurationManager.updateProjectConfiguration0(ProjectConfigurationManager.java:413)
+	at org.eclipse.m2e.core.internal.project.ProjectConfigurationManager.lambda$3(ProjectConfigurationManager.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.embedder.MavenImpl.execute(MavenImpl.java:1053)
+	at org.eclipse.m2e.core.internal.project.ProjectConfigurationManager.updateProjectConfiguration(ProjectConfigurationManager.java:338)
+	at org.eclipse.m2e.core.ui.internal.UpdateMavenProjectJob.runInWorkspace(UpdateMavenProjectJob.java:80)
+	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:43)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:473)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifacts(DefaultArtifactResolver.java:261)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifact(DefaultArtifactResolver.java:243)
+	at org.eclipse.aether.internal.impl.DefaultRepositorySystem.resolveArtifact(DefaultRepositorySystem.java:278)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:138)
+	... 32 more
+Caused by: org.eclipse.aether.transfer.ArtifactNotFoundException: org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.aether.internal.impl.DefaultUpdateCheckManager.newException(DefaultUpdateCheckManager.java:225)
+	at org.eclipse.aether.internal.impl.DefaultUpdateCheckManager.checkArtifact(DefaultUpdateCheckManager.java:201)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.gatherDownloads(DefaultArtifactResolver.java:586)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.performDownloads(DefaultArtifactResolver.java:525)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:449)
+	... 36 more
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:51:15.909
+!MESSAGE The POM for org.codehaus.mojo:exec-maven-plugin:jar: is missing, no dependency information available
+
+!ENTRY org.eclipse.core.resources 4 2 2026-12-25 18:51:15.911
+!MESSAGE Problems occurred when invoking code from plug-in: "org.eclipse.core.resources".
+!STACK 1
+org.eclipse.core.runtime.CoreException: Could not calculate build plan: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:549)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.setupMojoExecution(MavenProjectFacade.java:543)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.getMojoExecution(MavenProjectFacade.java:525)
+	at org.eclipse.m2e.core.project.configurator.AbstractCustomizableLifecycleMapping.getBuildParticipants(AbstractCustomizableLifecycleMapping.java:71)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:107)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:292)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.apache.maven.plugin.PluginResolutionException: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:140)
+	at org.eclipse.m2e.core.internal.project.registry.EclipsePluginDependenciesResolver.resolve(EclipsePluginDependenciesResolver.java:47)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.lambda$getPluginDescriptor$0(DefaultMavenPluginManager.java:183)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.lambda$get$0(DefaultPluginDescriptorCache.java:72)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.get(DefaultPluginDescriptorCache.java:70)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getPluginDescriptor(DefaultMavenPluginManager.java:181)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getMojoDescriptor(DefaultMavenPluginManager.java:271)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.getMojoDescriptor(DefaultBuildPluginManager.java:214)
+	at org.apache.maven.lifecycle.internal.DefaultLifecycleExecutionPlanCalculator.setupMojoExecution(DefaultLifecycleExecutionPlanCalculator.java:155)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:547)
+	... 27 more
+Caused by: org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:473)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifacts(DefaultArtifactResolver.java:261)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifact(DefaultArtifactResolver.java:243)
+	at org.eclipse.aether.internal.impl.DefaultRepositorySystem.resolveArtifact(DefaultRepositorySystem.java:278)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:138)
+	... 37 more
+Caused by: org.eclipse.aether.transfer.ArtifactNotFoundException: org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.aether.internal.impl.DefaultUpdateCheckManager.newException(DefaultUpdateCheckManager.java:225)
+	at org.eclipse.aether.internal.impl.DefaultUpdateCheckManager.checkArtifact(DefaultUpdateCheckManager.java:201)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.gatherDownloads(DefaultArtifactResolver.java:586)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.performDownloads(DefaultArtifactResolver.java:525)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:449)
+	... 41 more
+!SUBENTRY 1 org.eclipse.m2e.core 4 0 2026-12-25 18:51:15.912
+!MESSAGE Could not calculate build plan: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+!STACK 0
+org.apache.maven.plugin.PluginResolutionException: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:140)
+	at org.eclipse.m2e.core.internal.project.registry.EclipsePluginDependenciesResolver.resolve(EclipsePluginDependenciesResolver.java:47)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.lambda$getPluginDescriptor$0(DefaultMavenPluginManager.java:183)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.lambda$get$0(DefaultPluginDescriptorCache.java:72)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.get(DefaultPluginDescriptorCache.java:70)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getPluginDescriptor(DefaultMavenPluginManager.java:181)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getMojoDescriptor(DefaultMavenPluginManager.java:271)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.getMojoDescriptor(DefaultBuildPluginManager.java:214)
+	at org.apache.maven.lifecycle.internal.DefaultLifecycleExecutionPlanCalculator.setupMojoExecution(DefaultLifecycleExecutionPlanCalculator.java:155)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:547)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.setupMojoExecution(MavenProjectFacade.java:543)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.getMojoExecution(MavenProjectFacade.java:525)
+	at org.eclipse.m2e.core.project.configurator.AbstractCustomizableLifecycleMapping.getBuildParticipants(AbstractCustomizableLifecycleMapping.java:71)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:107)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:292)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:473)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifacts(DefaultArtifactResolver.java:261)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifact(DefaultArtifactResolver.java:243)
+	at org.eclipse.aether.internal.impl.DefaultRepositorySystem.resolveArtifact(DefaultRepositorySystem.java:278)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:138)
+	... 37 more
+Caused by: org.eclipse.aether.transfer.ArtifactNotFoundException: org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.aether.internal.impl.DefaultUpdateCheckManager.newException(DefaultUpdateCheckManager.java:225)
+	at org.eclipse.aether.internal.impl.DefaultUpdateCheckManager.checkArtifact(DefaultUpdateCheckManager.java:201)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.gatherDownloads(DefaultArtifactResolver.java:586)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.performDownloads(DefaultArtifactResolver.java:525)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:449)
+	... 41 more
+!SUBENTRY 1 org.eclipse.m2e.core 4 0 2026-12-25 18:51:15.912
+!MESSAGE Could not calculate build plan: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+!STACK 0
+org.apache.maven.plugin.PluginResolutionException: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:140)
+	at org.eclipse.m2e.core.internal.project.registry.EclipsePluginDependenciesResolver.resolve(EclipsePluginDependenciesResolver.java:47)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.lambda$getPluginDescriptor$0(DefaultMavenPluginManager.java:183)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.lambda$get$0(DefaultPluginDescriptorCache.java:72)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.get(DefaultPluginDescriptorCache.java:70)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getPluginDescriptor(DefaultMavenPluginManager.java:181)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getMojoDescriptor(DefaultMavenPluginManager.java:271)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.getMojoDescriptor(DefaultBuildPluginManager.java:214)
+	at org.apache.maven.lifecycle.internal.DefaultLifecycleExecutionPlanCalculator.setupMojoExecution(DefaultLifecycleExecutionPlanCalculator.java:155)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:547)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.setupMojoExecution(MavenProjectFacade.java:543)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.getMojoExecution(MavenProjectFacade.java:525)
+	at org.eclipse.m2e.core.project.configurator.AbstractCustomizableLifecycleMapping.getBuildParticipants(AbstractCustomizableLifecycleMapping.java:71)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:107)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:292)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:473)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifacts(DefaultArtifactResolver.java:261)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifact(DefaultArtifactResolver.java:243)
+	at org.eclipse.aether.internal.impl.DefaultRepositorySystem.resolveArtifact(DefaultRepositorySystem.java:278)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:138)
+	... 37 more
+Caused by: org.eclipse.aether.transfer.ArtifactNotFoundException: org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.aether.internal.impl.DefaultUpdateCheckManager.newException(DefaultUpdateCheckManager.java:225)
+	at org.eclipse.aether.internal.impl.DefaultUpdateCheckManager.checkArtifact(DefaultUpdateCheckManager.java:201)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.gatherDownloads(DefaultArtifactResolver.java:586)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.performDownloads(DefaultArtifactResolver.java:525)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:449)
+	... 41 more
+
+!ENTRY org.eclipse.core.resources 4 75 2026-12-25 18:51:15.914
+!MESSAGE Errors occurred during the build.
+!SUBENTRY 1 org.eclipse.m2e.core 4 75 2026-12-25 18:51:15.915
+!MESSAGE Errors running builder 'Maven Project Builder' on project 'MavenProj01'.
+!STACK 1
+org.eclipse.core.runtime.CoreException: Could not calculate build plan: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:549)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.setupMojoExecution(MavenProjectFacade.java:543)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.getMojoExecution(MavenProjectFacade.java:525)
+	at org.eclipse.m2e.core.project.configurator.AbstractCustomizableLifecycleMapping.getBuildParticipants(AbstractCustomizableLifecycleMapping.java:71)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:107)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:292)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.apache.maven.plugin.PluginResolutionException: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:140)
+	at org.eclipse.m2e.core.internal.project.registry.EclipsePluginDependenciesResolver.resolve(EclipsePluginDependenciesResolver.java:47)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.lambda$getPluginDescriptor$0(DefaultMavenPluginManager.java:183)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.lambda$get$0(DefaultPluginDescriptorCache.java:72)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.get(DefaultPluginDescriptorCache.java:70)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getPluginDescriptor(DefaultMavenPluginManager.java:181)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getMojoDescriptor(DefaultMavenPluginManager.java:271)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.getMojoDescriptor(DefaultBuildPluginManager.java:214)
+	at org.apache.maven.lifecycle.internal.DefaultLifecycleExecutionPlanCalculator.setupMojoExecution(DefaultLifecycleExecutionPlanCalculator.java:155)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:547)
+	... 27 more
+Caused by: org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:473)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifacts(DefaultArtifactResolver.java:261)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifact(DefaultArtifactResolver.java:243)
+	at org.eclipse.aether.internal.impl.DefaultRepositorySystem.resolveArtifact(DefaultRepositorySystem.java:278)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:138)
+	... 37 more
+Caused by: org.eclipse.aether.transfer.ArtifactNotFoundException: org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.aether.internal.impl.DefaultUpdateCheckManager.newException(DefaultUpdateCheckManager.java:225)
+	at org.eclipse.aether.internal.impl.DefaultUpdateCheckManager.checkArtifact(DefaultUpdateCheckManager.java:201)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.gatherDownloads(DefaultArtifactResolver.java:586)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.performDownloads(DefaultArtifactResolver.java:525)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:449)
+	... 41 more
+!SUBENTRY 2 org.eclipse.m2e.core 4 0 2026-12-25 18:51:15.915
+!MESSAGE Could not calculate build plan: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+!STACK 0
+org.apache.maven.plugin.PluginResolutionException: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:140)
+	at org.eclipse.m2e.core.internal.project.registry.EclipsePluginDependenciesResolver.resolve(EclipsePluginDependenciesResolver.java:47)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.lambda$getPluginDescriptor$0(DefaultMavenPluginManager.java:183)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.lambda$get$0(DefaultPluginDescriptorCache.java:72)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.get(DefaultPluginDescriptorCache.java:70)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getPluginDescriptor(DefaultMavenPluginManager.java:181)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getMojoDescriptor(DefaultMavenPluginManager.java:271)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.getMojoDescriptor(DefaultBuildPluginManager.java:214)
+	at org.apache.maven.lifecycle.internal.DefaultLifecycleExecutionPlanCalculator.setupMojoExecution(DefaultLifecycleExecutionPlanCalculator.java:155)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:547)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.setupMojoExecution(MavenProjectFacade.java:543)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.getMojoExecution(MavenProjectFacade.java:525)
+	at org.eclipse.m2e.core.project.configurator.AbstractCustomizableLifecycleMapping.getBuildParticipants(AbstractCustomizableLifecycleMapping.java:71)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:107)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:292)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:473)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifacts(DefaultArtifactResolver.java:261)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifact(DefaultArtifactResolver.java:243)
+	at org.eclipse.aether.internal.impl.DefaultRepositorySystem.resolveArtifact(DefaultRepositorySystem.java:278)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:138)
+	... 37 more
+Caused by: org.eclipse.aether.transfer.ArtifactNotFoundException: org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.aether.internal.impl.DefaultUpdateCheckManager.newException(DefaultUpdateCheckManager.java:225)
+	at org.eclipse.aether.internal.impl.DefaultUpdateCheckManager.checkArtifact(DefaultUpdateCheckManager.java:201)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.gatherDownloads(DefaultArtifactResolver.java:586)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.performDownloads(DefaultArtifactResolver.java:525)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:449)
+	... 41 more
+!SUBENTRY 1 org.eclipse.m2e.core 4 0 2026-12-25 18:51:15.915
+!MESSAGE Could not calculate build plan: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+!STACK 0
+org.apache.maven.plugin.PluginResolutionException: Plugin org.codehaus.mojo:exec-maven-plugin: or one of its dependencies could not be resolved: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:140)
+	at org.eclipse.m2e.core.internal.project.registry.EclipsePluginDependenciesResolver.resolve(EclipsePluginDependenciesResolver.java:47)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.lambda$getPluginDescriptor$0(DefaultMavenPluginManager.java:183)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.lambda$get$0(DefaultPluginDescriptorCache.java:72)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.apache.maven.plugin.DefaultPluginDescriptorCache.get(DefaultPluginDescriptorCache.java:70)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getPluginDescriptor(DefaultMavenPluginManager.java:181)
+	at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getMojoDescriptor(DefaultMavenPluginManager.java:271)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.getMojoDescriptor(DefaultBuildPluginManager.java:214)
+	at org.apache.maven.lifecycle.internal.DefaultLifecycleExecutionPlanCalculator.setupMojoExecution(DefaultLifecycleExecutionPlanCalculator.java:155)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.lambda$5(MavenProjectFacade.java:547)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.setupMojoExecution(MavenProjectFacade.java:543)
+	at org.eclipse.m2e.core.internal.project.registry.MavenProjectFacade.getMojoExecution(MavenProjectFacade.java:525)
+	at org.eclipse.m2e.core.project.configurator.AbstractCustomizableLifecycleMapping.getBuildParticipants(AbstractCustomizableLifecycleMapping.java:71)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$1(MavenBuilder.java:107)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:292)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:100)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.eclipse.aether.resolution.ArtifactResolutionException: The following artifacts could not be resolved: org.codehaus.mojo:exec-maven-plugin:jar: (absent): org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:473)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifacts(DefaultArtifactResolver.java:261)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolveArtifact(DefaultArtifactResolver.java:243)
+	at org.eclipse.aether.internal.impl.DefaultRepositorySystem.resolveArtifact(DefaultRepositorySystem.java:278)
+	at org.apache.maven.plugin.internal.DefaultPluginDependenciesResolver.resolve(DefaultPluginDependenciesResolver.java:138)
+	... 37 more
+Caused by: org.eclipse.aether.transfer.ArtifactNotFoundException: org.codehaus.mojo:exec-maven-plugin:jar: was not found in https://repo.maven.apache.org/maven2 during a previous attempt. This failure was cached in the local repository and resolution is not reattempted until the update interval of central has elapsed or updates are forced
+	at org.eclipse.aether.internal.impl.DefaultUpdateCheckManager.newException(DefaultUpdateCheckManager.java:225)
+	at org.eclipse.aether.internal.impl.DefaultUpdateCheckManager.checkArtifact(DefaultUpdateCheckManager.java:201)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.gatherDownloads(DefaultArtifactResolver.java:586)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.performDownloads(DefaultArtifactResolver.java:525)
+	at org.eclipse.aether.internal.impl.DefaultArtifactResolver.resolve(DefaultArtifactResolver.java:449)
+	... 41 more
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:51:57.343
+!MESSAGE The POM for org.codehaus.mojo:exec-maven-plugin:jar: is missing, no dependency information available
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:51:57.468
+!MESSAGE The POM for org.codehaus.mojo:exec-maven-plugin:jar: is missing, no dependency information available
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:52:56.660
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=xUK3HSMFAJrBPwAWwjRcllR.zRfCbUNRQJ0r21IP618-1798204977.480729-1.0.1.1-aDT3BitfxyxaBK5wzNtZt8bCVMJDuSmmqJox4mwu317YwG.pxWE6L7CkLTSK40rJnDDoLG0G6lvFDOKfMa__D1nJ5JeEsGRk423NTlfavxIAIDL71dGDsp.qw8j37w6m; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:52:57 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:52:57 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:52:56.773
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=95IjabyUbxKGsb7QJPRa4HeZDNpb05b0vzpPUsxzeqU-1798204977.5900402-1.0.1.1-k3AwIAqM1zW3W9r7igYWjr16gjcjx_X_cDO2c2XFWjlOiaft2JiGwFl5qxtf5nKf1PuHafxk34OEApKOXcY_G5JEak.RC_5b_glYxWRWOTC6OxBX4gPCwiSoCqJ_ACcq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:52:57 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:52:57 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:52:56.842
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=2KoZ3tUWEsRcAY45ERwnHEjlpt3HIDgPaYfPHS_hrxo-1798204977.6630125-1.0.1.1-Rtuo0vfpSrLvSSaVrNX_q9agYeAPdk8HXcCZf0KS6dTKTWBS3EvlziZVIZ1iOyGfdjBJuL7htPjBOqqsptBru75j6Yt2I.bfk3wRLFDBjjIltiJX2iW6w.dkZHNNuDin; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:52:57 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:52:57 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:52:57.097
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=kaG18jTXgz5JZH74T.kuOYHfJ3mpNMdk7Nr1GnJTfaU-1798204977.9180112-1.0.1.1-A2HRcm7Ph0PEknupBouXd9HvIUbYPnYD3JVlNDONRIdz6ESEVqh03GvNvrTlZtvD9qKoX..uT7vXJajiXKhAmiBi4KxFTLLIVL4Woct080LFjTLLzaZnsO_CpbS0j3JV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:52:57 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:52:57 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:52:57.183
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=rNISyjWcSYlqDHDwGhI.J9AJMBnNYrLkyfwIYvgNmnM-1798204978.0022788-1.0.1.1-c62l1gzVKMAdMDA.xvtmWMUafqCSkNOgG0dzCsq2GJNcIbEydQTRFPTi2StVZlosMDeDQgMxFRO9Jvk.go8nmZiw9oLYavW2Uz.5lQwjjXI1zTohI9jkBDQwVHV17qM2; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:52:58 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:52:58 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:52:57.225
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=PVKCn.Sy1c._f7hsjrLvVnMegkU04GO2QlSwi4W4B.s-1798204978.0502136-1.0.1.1-R_DPTVPsoHS2heiaPcJINWXkGCCReTGv93P89l7ISqgkD8Syrohev3821LK_vbyPbsR8zX.Mc2OH6Sjujwyolqo8ZJ1xJrX4L8nedFKT28xatuALWP0YobbHMn.Ds9rR; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:52:58 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:52:58 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:52:57.277
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=kJnwQAwf7j3JMOz0sFj9ke4C6BalqZAn6MPOivcoBp8-1798204978.102092-1.0.1.1-JCNIeEziSQPXiEIBiaJbIPIMiNOZGA2yR5jAsVSHUbIcbGIxM2yKVULrVpZbSnqXtk4Wr1BUkAzTJPtYURF2O7uCytCG2jomghBEzxdSIKedairzD8.gqLl9t1X_Pc4G; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:52:58 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:52:58 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:52:57.327
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=pjH31O4GYCeGqPbaxdesI5oWepw9qI.acyJKmKrYrh0-1798204978.1458366-1.0.1.1-2oa8E4.e3UYJsVYFCH8J2ocbebQjOzriiVabFiPSP6T1D9WHPzOk.AfRalpdCsO1_rbrtuQVoWlpCJ3tV5ZZkRKthu7SxOipA9x_agDZfVbWrRcrpYCk4979qurHBNqf; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:52:58 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:52:58 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:52:57.351
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=E8phcEy0mKsQiCojdHR6CvA4XODE9K7sP7lK2LcbUH8-1798204978.1742125-1.0.1.1-zbgcJUdHijJQ7cOHAedKWLVlb7Qv_Y6gca7taM8mg.ykYwjqzNG3v.cxAjX_F3dy6XOsY_ooCInHaLWAhjMWwLX_XtFeWtapjPdcv5N.p5ezo6J.MpX6c8AIy_oidxFq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 13:52:58 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 13:52:58 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:52:57.408
+!MESSAGE com.dipu.service
+!STACK 0
+java.lang.ClassNotFoundException: com.dipu.service
+	at org.codehaus.mojo.exec.URLClassLoaderBuilder$ExecJavaClassLoader.loadClass(URLClassLoaderBuilder.java:181)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	at org.codehaus.mojo.exec.ExecJavaMojo.doExec(ExecJavaMojo.java:371)
+	at org.codehaus.mojo.exec.ExecJavaMojo.lambda$execute$0(ExecJavaMojo.java:296)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 18:52:57.646
+!MESSAGE Classpath changed for project: MavenProj01
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 18:52:58.575
+!MESSAGE com.dipu.service
+!STACK 0
+java.lang.ClassNotFoundException: com.dipu.service
+	at org.codehaus.mojo.exec.URLClassLoaderBuilder$ExecJavaClassLoader.loadClass(URLClassLoaderBuilder.java:181)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	at org.codehaus.mojo.exec.ExecJavaMojo.doExec(ExecJavaMojo.java:371)
+	at org.codehaus.mojo.exec.ExecJavaMojo.lambda$execute$0(ExecJavaMojo.java:296)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+!ENTRY org.eclipse.m2e.logback.appender 4 0 2026-12-25 18:53:04.230
+!MESSAGE Status ERROR: org.eclipse.equinox.p2.discovery code=0 Failed to discover all connectors. children=[Status ERROR: org.eclipse.equinox.p2.discovery code=0 M2ERemoteBundleDiscoveryStrategy failed with an error org.eclipse.equinox.p2.core.ProvisionException: An error occurred while downloading https://github.com/eclipse-m2e/m2e-discovery-catalog/releases/download/2.x/catalog-2.x.xml. The cache file D:\Project\JRTP-DipuN-Project\.metadata\.plugins\org.eclipse.equinox.p2.discovery.compatibility\cache\downloading\discovery554145892 could not be renamed to D:\Project\JRTP-DipuN-Project\.metadata\.plugins\org.eclipse.equinox.p2.discovery.compatibility\cache\discovery554145892.]
+
+!ENTRY org.eclipse.jdt.core 4 4 2026-12-25 21:11:42.494
+!MESSAGE JavaBuilder handling CoreException
+!STACK 1
+org.eclipse.core.internal.resources.ResourceException(/MavenProj01/target/test-classes/com/dipu/service/AppTest.class)[368]: java.lang.Exception: File not found: D:\Project\JRTP-DipuN-Project\MavenProj01\target\test-classes\com\dipu\service\AppTest.class.
+	at org.eclipse.core.internal.resources.ResourceException.provideStackTrace(ResourceException.java:42)
+	at org.eclipse.core.internal.resources.ResourceException.<init>(ResourceException.java:38)
+	at org.eclipse.core.internal.localstore.FileSystemResourceManager.read(FileSystemResourceManager.java:877)
+	at org.eclipse.core.internal.resources.File.getContents(File.java:299)
+	at org.eclipse.jdt.internal.core.util.Util.getResourceContentsAsByteArray(Util.java:1175)
+	at org.eclipse.jdt.internal.core.builder.IncrementalImageBuilder.writeClassFileCheck(IncrementalImageBuilder.java:942)
+	at org.eclipse.jdt.internal.core.builder.IncrementalImageBuilder.writeClassFileContents(IncrementalImageBuilder.java:884)
+	at org.eclipse.jdt.internal.core.builder.AbstractImageBuilder.writeClassFile(AbstractImageBuilder.java:906)
+	at org.eclipse.jdt.internal.core.builder.AbstractImageBuilder.acceptResult(AbstractImageBuilder.java:217)
+	at org.eclipse.jdt.internal.compiler.Compiler.processCompiledUnits(Compiler.java:614)
+	at org.eclipse.jdt.internal.compiler.Compiler.compile(Compiler.java:474)
+	at org.eclipse.jdt.internal.compiler.Compiler.compile(Compiler.java:425)
+	at org.eclipse.jdt.internal.core.builder.AbstractImageBuilder.compile(AbstractImageBuilder.java:411)
+	at org.eclipse.jdt.internal.core.builder.IncrementalImageBuilder.compile(IncrementalImageBuilder.java:371)
+	at org.eclipse.jdt.internal.core.builder.AbstractImageBuilder.compile(AbstractImageBuilder.java:342)
+	at org.eclipse.jdt.internal.core.builder.IncrementalImageBuilder.incrementalBuildLoop(IncrementalImageBuilder.java:190)
+	at org.eclipse.jdt.internal.core.builder.IncrementalImageBuilder.build(IncrementalImageBuilder.java:150)
+	at org.eclipse.jdt.internal.core.builder.JavaBuilder.buildDeltas(JavaBuilder.java:304)
+	at org.eclipse.jdt.internal.core.builder.JavaBuilder.build(JavaBuilder.java:221)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+!SUBENTRY 1 org.eclipse.core.resources 4 368 2026-12-25 21:11:42.495
+!MESSAGE File not found: D:\Project\JRTP-DipuN-Project\MavenProj01\target\test-classes\com\dipu\service\AppTest.class.
+!STACK 0
+java.lang.Exception: File not found: D:\Project\JRTP-DipuN-Project\MavenProj01\target\test-classes\com\dipu\service\AppTest.class.
+	at org.eclipse.core.internal.resources.ResourceException.provideStackTrace(ResourceException.java:42)
+	at org.eclipse.core.internal.resources.ResourceException.<init>(ResourceException.java:38)
+	at org.eclipse.core.internal.localstore.FileSystemResourceManager.read(FileSystemResourceManager.java:877)
+	at org.eclipse.core.internal.resources.File.getContents(File.java:299)
+	at org.eclipse.jdt.internal.core.util.Util.getResourceContentsAsByteArray(Util.java:1175)
+	at org.eclipse.jdt.internal.core.builder.IncrementalImageBuilder.writeClassFileCheck(IncrementalImageBuilder.java:942)
+	at org.eclipse.jdt.internal.core.builder.IncrementalImageBuilder.writeClassFileContents(IncrementalImageBuilder.java:884)
+	at org.eclipse.jdt.internal.core.builder.AbstractImageBuilder.writeClassFile(AbstractImageBuilder.java:906)
+	at org.eclipse.jdt.internal.core.builder.AbstractImageBuilder.acceptResult(AbstractImageBuilder.java:217)
+	at org.eclipse.jdt.internal.compiler.Compiler.processCompiledUnits(Compiler.java:614)
+	at org.eclipse.jdt.internal.compiler.Compiler.compile(Compiler.java:474)
+	at org.eclipse.jdt.internal.compiler.Compiler.compile(Compiler.java:425)
+	at org.eclipse.jdt.internal.core.builder.AbstractImageBuilder.compile(AbstractImageBuilder.java:411)
+	at org.eclipse.jdt.internal.core.builder.IncrementalImageBuilder.compile(IncrementalImageBuilder.java:371)
+	at org.eclipse.jdt.internal.core.builder.AbstractImageBuilder.compile(AbstractImageBuilder.java:342)
+	at org.eclipse.jdt.internal.core.builder.IncrementalImageBuilder.incrementalBuildLoop(IncrementalImageBuilder.java:190)
+	at org.eclipse.jdt.internal.core.builder.IncrementalImageBuilder.build(IncrementalImageBuilder.java:150)
+	at org.eclipse.jdt.internal.core.builder.JavaBuilder.buildDeltas(JavaBuilder.java:304)
+	at org.eclipse.jdt.internal.core.builder.JavaBuilder.build(JavaBuilder.java:221)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 22:42:23.472
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=p2iKHtBslhMcCIrR84jyV1JtCVbHNfnhfe4gL.XS8FI-1798218744.4854012-1.0.1.1-EWMe5.nPzKOSqPdZ0crqj3S9C02vW9jX02CS8eWb6BlkRzXfZl3xkRauTd.URrpZrJ5jMZnTfknCLg.zg2fSZZq33_4ZKImb7qeJrrVBkulw2wET3XXaqS4uMfNbe2BG; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=maven.org; Expires=Fri, 25 Dec 2026 17:42:24 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 17:42:24 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 22:42:23.567
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=cme.ued.PJjvhXvCgjV17MZfqorZaUOsF5AT6lXc4iI-1798218744.4887466-1.0.1.1-aIN6tuCoYxYRvElr9yB02n6Vr5p8miRl8ZKBoPAvlTM6k6wW7hiM5tioWtqE_f7cl66_AC2d7jc2nzUyasUZtrNBNBALWF2QrkAWJZOuCGuNRPC6pTTTeyb28fZjyxsp; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=maven.org; Expires=Fri, 25 Dec 2026 17:42:24 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 17:42:24 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 22:43:57.784
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=3nb85JuVBEP4.r5IxhRsBK7Kp9Y3TnSE.tyFVKdfToA-1798218838.801436-1.0.1.1-mBXl6lA5agiYEo4sNnBIoRHkBheRjVIRYhg5TizPk7Ezp48TjM1_riGUh_k5NOA6vy4Mw1oJQpGcBl0dNoyjT4.4q6WCJ2kO.SOjiMv64NCCKyvZ5h_Ex.AmHiKzKqoz; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=maven.org; Expires=Fri, 25 Dec 2026 17:43:58 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 17:43:58 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 22:43:57.937
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=Pp3Ew4kht3RVCsq8dgzKxQrmHJ.HSt9KYTzw0WNzIa8-1798218838.813818-1.0.1.1-Bkcjj_HAl6XjfeD8dFeMJxfnKZp4sEQfqnTuNWDYdQnWmTb73dJb_oKA5yHnqc9OMtq5reeTacXY31rr8Oe.0VcanrUfwo7ce2VjCYcvXMssyb4R8EgELOV92MHy5mQs; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=maven.org; Expires=Fri, 25 Dec 2026 17:43:58 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 17:43:58 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 22:44:10.927
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=.M5I5QLp.IncJPbAQQJfv7tGXXJrMrdekjXecQtZDwE-1798218851.9417439-1.0.1.1-D8iXlMFlBtHV0H.Cvj5uH2N9__fP95J2tMyVDpodMRivfBDFpsjOKzXjlvmT_Js9D58rFMGz1BX2BTk9KwKbJ3m3XR7lTqiXx5wXn4xadPy_P2K8XeBmHtGQv7GIprOz; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 17:44:11 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 17:44:11 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 22:44:10.980
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=EmdrlGOHh2z1tgrSDavzNcusQr8jC0XXqekwy_cR7Ks-1798218851.9934783-1.0.1.1-x3SEl8u3GeJMlczsGctGUYlzLugqr1uw1vrFDuPk89QAcY8h1N7fUjxeGU.BP8J1ATFGlA2WbJgmzoMpFb9wm1i9EodjfUFEyfGBWbwZx7zR7IaTTIHBKayGZkBNW5re; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 17:44:12 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 17:44:12 GMT
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 22:45:02.094
+!MESSAGE Classpath changed for project: MavenProj02-StringUtil
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 22:45:03.019
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=KyMOPu3Hr5jiVTfU59O77ZudmibaDryErhvXlwLF_cg-1798218904.0329168-1.0.1.1-.h8OOjnGLw138BhmCPlAjMUACec2kF7V0Eqi9y2hB3qzTR4m.xrtNiyijFGHBgvn4r5JOkjHCzLOXRvihnsga6WXcKQ7JEXd7OhriPYbd7yJfU_olCQqWVF3XOL8WIBE; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 17:45:04 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 17:45:04 GMT
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 22:45:03.066
+!MESSAGE Classpath changed for project: MavenProj02-StringUtil
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 22:45:20.432
+!MESSAGE Classpath changed for project: MavenProj02-StringUtil
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 23:37:40.629
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=1B0LBIpe3TYEYzRJKFWxyL0BjZTjuoaF34nF1CrvWpM-1798222061.5935557-1.0.1.1-GsVHrA5ZbLLxuiTqUHvehgPRoTqIgnwVPFtSvG7xQej11l0ZtaMh1QnZlgWvFQ4flAa.j3wEBdFefgN4EP4yPKIWcYwycK6Bm9Ss6WazrJ87l3Sq7rFqzLXMKB7xtm0l; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=maven.org; Expires=Fri, 25 Dec 2026 18:37:41 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 18:37:41 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-25 23:37:40.639
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=M1RfnBfuSBqXu4vv7APEfSNZLRTF7BfKR4m92pjiWl0-1798222061.5983717-1.0.1.1-kigCkbHj.1odc826fw4.zm0wbJrZt9L1sSgEp2ajw9jTt10_mHXcWoEEQ95XI5_Dq8dKyiBY82Lt3KlDKgbnnuWKU345DE_VgbXisgwCXcugNSBycidd9zR6plrXAext; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=maven.org; Expires=Fri, 25 Dec 2026 18:37:41 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 18:37:41 GMT
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 23:39:20.877
+!MESSAGE Classpath changed for project: MavenProject03-Flipkart
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-25 23:45:56.452
+!MESSAGE Classpath changed for project: MavenProject03-Flipkart
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-26 00:01:21.727
+!MESSAGE Classpath changed for project: MavenProject03-Flipkart
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-26 00:01:33.149
+!MESSAGE Classpath changed for project: MavenProject03-Flipkart
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-26 00:22:25.701
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=NAVQaM2Sg0VWPodRmBeDi6BhixICCkHC1OPZHRiy3fM-1798224746.7005825-1.0.1.1-MBLyu2NiYKdXSooPoOSG4V4d3CjNfq23begq27FVAqjzWazFoYIj9ez9CEveP3m5ZvT4aELHBZpsdaxkTnUmXD7qgdS6068udQFBo7PPTkLHLJ2a2riN9OCXixx2bSnf; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=maven.org; Expires=Fri, 25 Dec 2026 19:22:26 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 19:22:26 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-26 00:22:25.733
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=XcR0R19hnTO7Hrp1Szdw_elMDkSbH8WFm0SB2ViPFUs-1798224746.7043145-1.0.1.1-4kkvtqSZ8Ss8n_1Y8D9YKmrurwM8WXaMiwpe6lrwj3scpUhmT4_94TTD372ZtBwdz1o.Mz6YHDm82rUJ_ggDlL9BOLfgLw60gXKkcEIiRCgi9UAmu2fUM4CL7Qqf6pPW; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=maven.org; Expires=Fri, 25 Dec 2026 19:22:26 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 19:22:26 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-26 00:23:11.490
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=vooBcJXHCke0vej6_V69EjUEjeJPEzSoY9vXvaWfk64-1798224792.5884101-1.0.1.1-nwE8Ryk8llux1Z4uWxjlvxACEV7yz4.bCV8qCwP77HHjH2p6Z685wMMdp4uX3mXfciGAlQ5Qd17qqW6olE8ChRT2md70m3_u4ffg6Yzlt9Bb9.trgDzL_M_j9R.U.lVV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 19:23:12 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 19:23:12 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-26 00:23:11.572
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=2IFAv7hjWACIJd1ADuMG8ICDptBxLaLQ41c5zrCoXX8-1798224792.6672664-1.0.1.1-I_ElWOURWcFPu_N0JAfykUaIJT4r2ftYob3ume2MjvDFze72UdzRDXmTx4v4c24Xq0vDG_nKlGexHJhSOrRALZb8f6g_419PmlvoOPeB8ymh0XHU.QGuY7IMNQ.msLsx; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 19:23:12 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 19:23:12 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-26 00:24:36.436
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=.Y44_MISOAjQV3RAaf0yfjOdGtwHroVcGpnAAeliiOI-1798224877.532833-1.0.1.1-80gYQ5dc7kWNPDsONBZ.kRkwsHQs02hGK20_I642DhXPHH6DcO_XXRI0rwJeCuDNUBYbiaX5GFdVUOpvJ69sOcvAWjkwsvk2_1WTr_rNdoIGpWE.C5u2FQpoGtMGKsvb; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 19:24:37 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 19:24:37 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-26 00:24:36.522
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=rrCCu2s8zeWSwbIxk3fSKOs7avLEcysD8smS_8K3tzA-1798224877.6205742-1.0.1.1-2m75wj0k8jnZZF3S8doo.gOp.SgFE_37J78BZPCG1fX9hVOhWzZUPuM3OBjnU_S_dg7Tr0qWTdhKh2fQWv7WCbBTJxxBm_McsIODNa6q48RMllkj1DsYj3VRv0k8gwxi; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 19:24:37 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 19:24:37 GMT
+
+!ENTRY org.eclipse.wst.common.project.facet.core 4 0 2026-12-26 00:24:38.035
+!MESSAGE Project facet wst.jsdt.web has not been defined. It is used in plugin org.eclipse.jst.server.core.
+
+!ENTRY org.eclipse.wst.common.project.facet.core 4 0 2026-12-26 00:24:38.035
+!MESSAGE Project facet wst.jsdt.web has not been defined. It is used in plugin org.eclipse.jst.server.preview.adapter.
+
+!ENTRY org.eclipse.wst.common.project.facet.core 4 0 2026-12-26 00:24:38.035
+!MESSAGE Project facet wst.jsdt.web has not been defined. It is used in plugin org.eclipse.jst.server.tomcat.core.
+
+!ENTRY org.eclipse.wst.common.project.facet.core 4 0 2026-12-26 00:24:38.035
+!MESSAGE Project facet wst.jsdt.web has not been defined. It is used in plugin org.eclipse.wst.server.http.core.
+
+!ENTRY org.eclipse.wst.common.project.facet.core 4 0 2026-12-26 00:24:38.035
+!MESSAGE Project facet wst.jsdt.web has not been defined. It is used in plugin org.eclipse.wst.server.preview.adapter.
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-26 00:24:38.509
+!MESSAGE Classpath changed for project: MavenProject04-WebApp
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-26 00:24:38.786
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=RApVvIsAJx0KTHsDhj.lP1gX6bac9.8wAwB2r9_eeWc-1798224879.8854716-1.0.1.1-AYUfXvjj.nCcvQLywF.Mp069txn5YB0g10XYbGDVYVMdUOiQ_AphdDhAsH3RMJAgSIu1eE04dEBJwjUK7kYYA.jVrNgwBsc_hr_KjjUVn9861AEZq5yCWMo9dMhbTExV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 19:24:39 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 19:24:39 GMT
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-12-26 00:24:38.914
+!MESSAGE Invalid cookie header: "set-cookie: __cf_bm=wzr4F5cdATgLGrGkzbkx.B1n9mlX1ozUdQhEau5U8U0-1798224880.0136914-1.0.1.1-ACMeDy4d_zYH2.YZTN6_90n8FNku6GoCGDSGC.u1sNg.4Z1A.jdDpVvw3zedUURMDAmYPIUOmG4tAWV0fde.AEg9yCj.3kO_IVaIZWBxdKZtpRb_bDMLH9iGPt0TYd1p; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=repo.maven.apache.org; Expires=Fri, 25 Dec 2026 19:24:40 GMT". Invalid 'expires' attribute: Fri, 25 Dec 2026 19:24:40 GMT
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-26 00:24:40.205
+!MESSAGE Classpath changed for project: MavenProject04-WebApp
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-26 00:26:12.710
+!MESSAGE Classpath changed for project: MavenProject04-WebApp
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-26 00:27:26.791
+!MESSAGE Classpath changed for project: MavenProject04-WebApp
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-26 00:31:23.440
+!MESSAGE Classpath changed for project: MavenProject04-WebApp
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-26 00:31:23.464
+!MESSAGE Classpath changed for project: MavenProject04-WebApp
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-26 00:32:02.063
+!MESSAGE Classpath changed for project: MavenProject04-WebApp
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-26 00:32:21.652
+!MESSAGE Classpath changed for project: MavenProject04-WebApp
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-26 00:33:11.634
+!MESSAGE Classpath changed for project: MavenProject04-WebApp
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-26 00:33:42.736
+!MESSAGE Classpath changed for project: MavenProject04-WebApp
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-26 00:34:00.535
+!MESSAGE Classpath changed for project: MavenProject04-WebApp
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2026-12-26 00:34:51.396
+!MESSAGE Classpath changed for project: MavenProject04-WebApp
